@@ -40,11 +40,11 @@ export default function BlogIndexPage() {
           {blogPosts.map((post) => (
             <li key={post.slug}>
               <article className="group relative grid overflow-hidden rounded-2xl border border-line bg-surface transition-colors hover:border-accent sm:grid-cols-[15rem_1fr]">
-                {/* Decorative thumbnail: the title right next to it already names the post. */}
+                {/* Cover with its own alt text so it can rank in Google Images; the card link is on the title. */}
                 <div className="p-4 pb-0 sm:self-center sm:pb-4 sm:pr-0">
                   <Image
                     src={post.cover.src}
-                    alt=""
+                    alt={post.cover.alt}
                     width={1200}
                     height={630}
                     sizes="(max-width: 640px) 100vw, 240px"

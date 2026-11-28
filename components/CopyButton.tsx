@@ -1,6 +1,7 @@
 "use client";
 
-import { Check, Copy } from "lucide-react";
+import { Check } from "lucide-react";
+import { SpriteIcon } from "@/components/IconSprite";
 import { useEffect, useRef, useState } from "react";
 import { copyText } from "@/lib/clipboard";
 
@@ -60,7 +61,7 @@ export function CopyButton({
               : "bg-accent-soft text-accent-strong hover:bg-accent hover:text-on-accent"
       }`}
     >
-      {copied ? <Check size={large ? 18 : 16} aria-hidden /> : <Copy size={large ? 18 : 16} aria-hidden />}
+      {copied ? <Check size={large ? 18 : 16} aria-hidden /> : <SpriteIcon id="copy" size={large ? 18 : 16} />}
       <span aria-hidden>{copied ? "Copiado!" : state === "error" ? "Erro" : idleText}</span>
     </button>
   );

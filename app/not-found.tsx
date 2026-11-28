@@ -3,8 +3,8 @@ import Link from "next/link";
 import { navPages } from "@/data/style-pages";
 
 export const metadata: Metadata = {
+  // No robots here: Next.js already adds <meta name="robots" content="noindex"> to 404s.
   title: "Página não encontrada",
-  robots: { index: false, follow: true },
 };
 
 export default function NotFound() {

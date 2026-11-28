@@ -1,4 +1,4 @@
-import { Heart } from "lucide-react";
+import { SpriteIcon } from "@/components/IconSprite";
 import { CopyButton } from "@/components/CopyButton";
 
 /**
@@ -49,7 +49,7 @@ export function ResultCard({
               favorite ? "text-accent" : "text-ink-soft"
             }`}
           >
-            <Heart size={19} aria-hidden fill={favorite ? "currentColor" : "none"} />
+            <SpriteIcon id="heart" size={19} fill={favorite ? "currentColor" : "none"} />
           </button>
         )}
       </div>
