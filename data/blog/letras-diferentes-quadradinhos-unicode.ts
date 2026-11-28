@@ -6,6 +6,7 @@ const t = (styleId: string, text: string) => getStyle(styleId).transform(text);
 export const quadradinhosUnicode: BlogPost = {
   slug: "letras-diferentes-quadradinhos-unicode",
   title: "Por que as letras diferentes viram quadradinhos? Entenda o Unicode",
+  metaTitle: "Letras diferentes viram quadradinhos? Entenda o Unicode",
   description:
     "Suas letras diferentes aparecem como quadradinhos ou pontos de interrogação? Entenda o que é o Unicode, por que isso acontece e como resolver em cada caso.",
   datePublished: "2026-11-15",

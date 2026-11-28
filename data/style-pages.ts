@@ -985,7 +985,7 @@ export const stylePages: StylePage[] = [
       },
     ],
     related: ["letras-para-tatuagem", "letras-para-free-fire", "nomes-para-free-fire-masculino", "letras-em-negrito", "simbolos", "alfabeto-de-letras-diferentes", "letras-cursivas"],
-    relatedPosts: ["nomes-para-free-fire"],
+    relatedPosts: ["nomes-para-free-fire", "letras-diferentes-quadradinhos-unicode"],
   },
 
   /* ------------------------------------------------------------------ */
@@ -1133,13 +1133,14 @@ export const stylePages: StylePage[] = [
       },
     ],
     related: ["letras-para-instagram", "gerador-de-nick", "letras-para-tiktok", "letras-bonitas", "simbolos", "alfabeto-de-letras-diferentes"],
+    relatedPosts: ["frases-para-bio-do-instagram", "letras-diferentes-quadradinhos-unicode"],
   },
 
   /* ------------------------------------------------------------------ */
   {
     slug: "letras-para-instagram",
     navLabel: "Letras para Instagram",
-    metaTitle: "Letras para Instagram: +70 Fontes para Copiar e Colar (Bio e Nome)",
+    metaTitle: "Letras para Instagram: +70 Fontes para Copiar e Colar",
     absoluteTitle: true,
     metaDescription:
       "Letras para Instagram para copiar e colar na bio, no nome e nas legendas. Mais de 70 fontes diferentes, grátis e sem baixar nada.",
@@ -1493,7 +1494,7 @@ export const stylePages: StylePage[] = [
       },
     ],
     related: ["letras-para-whatsapp", "letras-em-negrito", "letras-pequenas", "letras-para-instagram", "letras-bonitas", "simbolos"],
-    relatedPosts: ["como-mudar-a-fonte-do-whatsapp"],
+    relatedPosts: ["como-mudar-a-fonte-do-whatsapp", "letras-diferentes-quadradinhos-unicode"],
   },
 
   /* ------------------------------------------------------------------ */

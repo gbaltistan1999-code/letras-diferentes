@@ -12,7 +12,7 @@ import { buildMetadata, webApplicationSchema } from "@/lib/seo";
 import type { FaqItem } from "@/types";
 
 const path = `/${tiktokPage.slug}`;
-const title = "Letras para TikTok: Fontes Diferentes para Nome, Bio e Comentários";
+const title = "Letras para TikTok: Fontes para Nome, Bio e Comentários";
 const description =
   "Letras para TikTok grátis: transforme seu texto em cursiva, negrito, gótica e aesthetic. Copie e cole no nome, na bio, nos comentários e na legenda.";
 
@@ -259,7 +259,14 @@ export default function TikTokLettersPage() {
 
         <section aria-labelledby="ideias">
           <H2 id="ideias">Ideias de nome e bio para TikTok</H2>
-          <p className="mt-3 text-ink-soft">Toque em Copiar. Troque as palavras pelas suas no conversor.</p>
+          <p className="mt-3 text-ink-soft">
+            Toque em Copiar. Troque as palavras pelas suas no conversor. Para mais ideias curtas que cabem nos 80 caracteres
+            da bio, veja as{" "}
+            <Link href="/blog/frases-para-bio-do-instagram" className="text-accent underline underline-offset-2">
+              frases para bio do Instagram
+            </Link>
+            .
+          </p>
           <ul className="mt-5 grid gap-2.5 sm:grid-cols-2">
             {ideas.map((p, i) => (
               <li key={p} className="flex items-center gap-3 rounded-xl border border-line bg-surface px-4 py-3">
