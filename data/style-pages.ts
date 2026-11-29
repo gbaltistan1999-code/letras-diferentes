@@ -1281,7 +1281,7 @@ export const stylePages: StylePage[] = [
       },
     ],
     related: ["letras-para-tiktok", "letras-para-whatsapp", "nome-personalizado", "letras-bonitas", "letras-pequenas", "letras-cursivas", "letras-riscadas"],
-    relatedPosts: ["frases-para-bio-do-instagram"],
+    relatedPosts: ["nomes-para-instagram", "frases-para-bio-do-instagram"],
   },
 
   /* ------------------------------------------------------------------ */

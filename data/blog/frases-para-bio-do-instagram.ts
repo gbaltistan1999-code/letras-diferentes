@@ -143,7 +143,7 @@ Use um estilo só em parte da bio, como o seu nome ou uma palavra-chave, para de
 ## Cuidados com letras diferentes na bio
 
 - **Limite de 150 caracteres:** alguns símbolos estilizados podem ocupar mais espaço na contagem.
-- **Busca:** o Instagram não encontra palavras escritas com letras estilizadas como palavras normais. Deixe o nome e a profissão em texto comum.
+- **Busca:** o Instagram não encontra palavras escritas com letras estilizadas como palavras normais. Deixe o nome e a profissão em texto comum. Para ideias de nome de perfil, veja os [nomes para Instagram](/blog/nomes-para-instagram).
 - **Acessibilidade:** leitores de tela podem ler letras estilizadas de forma confusa. Use os estilos como enfeite.
 - **Compatibilidade:** se algum estilo virar quadradinho, entenda o porquê em [por que as letras diferentes viram quadradinhos](/blog/letras-diferentes-quadradinhos-unicode).
 
