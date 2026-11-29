@@ -26,7 +26,7 @@ export const siteConfig = {
     instagram: "https://www.instagram.com/letrasdiferentes2026/",
     tiktok: "",
     pinterest: "https://www.pinterest.com/letrasdiferentes2026/",
-    youtube: "",
+    youtube: "https://www.youtube.com/channel/UCxppi9p43G1Tc4RNNvdybaQ",
     x: "",
   },
   /** Contact email shown on /contato, /sobre-nos and the legal pages. */
