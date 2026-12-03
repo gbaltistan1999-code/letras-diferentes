@@ -301,7 +301,8 @@ export default function NickGeneratorPage() {
               </li>
               <li>
                 <strong>Roblox:</strong> o nome de usuário só aceita letras, números e sublinhado. As letras estilizadas podem
-                funcionar no nome de exibição, mas o filtro recusa muitas delas.
+                funcionar no nome de exibição, mas o filtro recusa muitas delas. Veja ideias que o jogo aceita em{" "}
+                <Link href="/blog/nomes-para-roblox">nomes para Roblox</Link>.
               </li>
               <li>
                 <strong>Discord:</strong> o nome de usuário é simples, mas o nome de exibição e o apelido do servidor aceitam

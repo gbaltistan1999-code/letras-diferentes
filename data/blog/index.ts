@@ -17,9 +17,10 @@ import { quadradinhosUnicode } from "./letras-diferentes-quadradinhos-unicode";
 import { nomesParaFreeFire } from "./nomes-para-free-fire";
 import { nomesParaInstagram } from "./nomes-para-instagram";
 import { frasesDeAniversario } from "./frases-de-aniversario";
+import { nomesParaRoblox } from "./nomes-para-roblox";
 
 /** Newest first. */
-export const blogPosts: BlogPost[] = [frasesDeAniversario, nomesParaInstagram, frasesDeNatalEAnoNovo, comoMudarAFonteDoWhatsapp, frasesParaStatus, nomesParaGrupoDeWhatsapp, nomesParaFreeFire, frasesParaBio, quadradinhosUnicode].sort((a, b) =>
+export const blogPosts: BlogPost[] = [nomesParaRoblox, frasesDeAniversario, nomesParaInstagram, frasesDeNatalEAnoNovo, comoMudarAFonteDoWhatsapp, frasesParaStatus, nomesParaGrupoDeWhatsapp, nomesParaFreeFire, frasesParaBio, quadradinhosUnicode].sort((a, b) =>
   b.datePublished.localeCompare(a.datePublished),
 );
 
