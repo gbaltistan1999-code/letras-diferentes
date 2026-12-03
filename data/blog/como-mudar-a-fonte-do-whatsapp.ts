@@ -93,7 +93,7 @@ Como fazer:
 3. Toque em **Copiar** no estilo que mais gostar.
 4. Cole no WhatsApp: na conversa, no status, no nome ou no recado.
 
-Diferente dos formatos nativos, as letras diferentes continuam com o mesmo estilo quando você cola o texto em outro app, como o Instagram ou o TikTok. E funcionam também no nome e no recado, onde os símbolos de negrito e itálico não funcionam.
+Diferente dos formatos nativos, as letras diferentes, como as [letras em negrito](/letras-em-negrito) e as [letras riscadas](/letras-riscadas) do gerador, continuam com o mesmo estilo quando você cola o texto em outro app, como o Instagram ou o TikTok. E funcionam também no nome e no recado, onde os símbolos de negrito e itálico não funcionam.
 
 ## Onde usar letras diferentes no WhatsApp
 

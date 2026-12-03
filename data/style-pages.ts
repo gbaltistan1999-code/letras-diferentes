@@ -184,7 +184,7 @@ export const stylePages: StylePage[] = [
       },
     ],
     related: ["nome-personalizado", "letras-bonitas", "letras-em-negrito", "alfabeto-de-letras-diferentes", "letras-para-instagram", "letras-goticas", "letras-para-tatuagem"],
-    relatedPosts: ["frases-para-bio-do-instagram", "nomes-para-grupo-de-whatsapp"],
+    relatedPosts: ["frases-de-aniversario", "frases-para-bio-do-instagram"],
   },
 
   /* ------------------------------------------------------------------ */
@@ -1175,7 +1175,7 @@ export const stylePages: StylePage[] = [
       {
         heading: "Letras para nome do Instagram",
         paragraphs: [
-          "O campo “Nome” aparece em negrito no topo do perfil e também nas buscas. Você pode usar letras diferentes nele sem problema. O @ (nome de usuário), porém, só aceita letras normais, números, ponto e underline. Uma dica: mantenha seu nome real legível, porque é por ele que as pessoas pesquisam você.",
+          "O campo “Nome” aparece em negrito no topo do perfil e também nas buscas. Você pode usar letras diferentes nele sem problema. O @ (nome de usuário), porém, só aceita letras normais, números, ponto e underline. Uma dica: mantenha seu nome real legível, porque é por ele que as pessoas pesquisam você. Precisa de inspiração? Veja 50 [nomes para Instagram](/blog/nomes-para-instagram) prontos para copiar.",
         ],
       },
       {

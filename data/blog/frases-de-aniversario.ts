@@ -24,7 +24,7 @@ export const frasesDeAniversario: BlogPost = {
   title: "Frases de aniversário: 80 mensagens para copiar (com letras diferentes)",
   metaTitle: "Frases de Aniversário: 80 Mensagens Curtas para Copiar",
   description:
-    "Frases de aniversário curtas e prontas para copiar: mensagens para amiga, mãe, pai, namorado, filho, religiosas e engraçadas, com letras diferentes e símbolos.",
+    "Frases de aniversário curtas para copiar: mensagens para amiga, mãe, pai, namorado, filho, religiosas e engraçadas, com letras diferentes e símbolos.",
   excerpt:
     "Mais de 80 frases de aniversário para copiar: curtas, para amigos, família, amor, religiosas, engraçadas e com letras diferentes, além de símbolos de festa.",
   datePublished: "2026-12-02",
@@ -134,7 +134,7 @@ Para o status do WhatsApp, o Story do Instagram ou a mensagem no grupo, o "feliz
 
 ${aniversarioStyled.map((s) => `+ ${s}`).join("\n")}
 
-Quer escrever o nome do aniversariante assim? Digite no [gerador de letras diferentes](/) e escolha o estilo. A [letra cursiva](/letras-cursivas) e as [letras bonitas](/letras-bonitas) combinam muito com mensagens de parabéns.
+Quer escrever o nome do aniversariante assim? Digite no [gerador de letras diferentes](/) e escolha o estilo. A [letra cursiva](/letras-cursivas), as [letras em negrito](/letras-em-negrito) e as [letras bonitas](/letras-bonitas) combinam muito com mensagens de parabéns.
 
 ## Frases de aniversário para status e legenda
 

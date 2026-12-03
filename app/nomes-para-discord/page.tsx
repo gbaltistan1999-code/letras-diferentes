@@ -361,6 +361,7 @@ export default function DiscordPage() {
             { href: "/letras-goticas", label: "Letras góticas", description: "Fraktur clássica e em negrito." },
             { href: "/nome-invisivel", label: "Nome invisível", description: "Espaço invisível para copiar." },
             { href: "/nomes-para-free-fire-masculino", label: "Nomes para Free Fire", description: "Mais de 100 nicks para o jogo." },
+            { href: "/blog/nomes-para-roblox", label: "Nomes para Roblox", description: "60 nicks que o Roblox aceita." },
           ]}
         />
       </article>

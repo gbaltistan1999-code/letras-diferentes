@@ -138,7 +138,7 @@ Uma para cada dia, de segunda a domingo:
 + Sábado é para fazer nada e não sentir culpa.
 + Domingo é dia de família, café e preguiça.
 
-No fim de ano, veja também as [frases de Natal e Ano Novo](/blog/frases-de-natal-e-ano-novo) para o status.
+No fim de ano, veja também as [frases de Natal e Ano Novo](/blog/frases-de-natal-e-ano-novo) para o status. E para dar parabéns a alguém, tem mais de 80 [frases de aniversário](/blog/frases-de-aniversario).
 
 ## Frases para status com letras diferentes
 
@@ -166,7 +166,7 @@ Quer escrever a sua própria frase assim? Use o nosso [conversor de letras para 
 - **Combine com o momento:** uma frase de motivação na segunda e uma engraçada na sexta funcionam melhor.
 - **Use emojis com moderação:** um ou dois dão cor, dez cansam.
 - **Indireta, só leve:** status é público para seus contatos. Evite expor brigas ou pessoas.
-- **Destaque com letras diferentes:** uma palavra em cursiva ou negrito já faz o status se destacar. Se a outra pessoa vir quadradinhos, entenda [por que as letras diferentes viram quadradinhos](/blog/letras-diferentes-quadradinhos-unicode).
+- **Destaque com letras diferentes:** uma palavra em cursiva ou [negrito](/letras-em-negrito) já faz o status se destacar. Se a outra pessoa vir quadradinhos, entenda [por que as letras diferentes viram quadradinhos](/blog/letras-diferentes-quadradinhos-unicode).
 
 ## Perguntas frequentes
 

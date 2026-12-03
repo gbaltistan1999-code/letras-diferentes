@@ -33,7 +33,7 @@ export const frasesDeNatalEAnoNovo: BlogPost = {
   title: "Frases de Natal e Ano Novo: 70 mensagens para copiar (com letras diferentes)",
   metaTitle: "Frases de Natal e Ano Novo: 70 Mensagens para Copiar",
   description:
-    "Frases de Natal e Ano Novo curtas e prontas para copiar: mensagens para família, amigos, status do WhatsApp e Instagram, com letras diferentes e símbolos de Natal.",
+    "Frases de Natal e Ano Novo curtas para copiar: mensagens para família, amigos, status do WhatsApp e Instagram, com letras diferentes e símbolos de Natal.",
   excerpt:
     "Mais de 70 frases de Natal e Ano Novo para copiar: curtas, para família, amigos, religiosas, engraçadas e com letras diferentes, além de símbolos natalinos.",
   datePublished: "2026-11-23",
@@ -163,7 +163,7 @@ Quer mais? Veja todos os [símbolos para copiar](/simbolos).
 - **Personalize:** acrescente o nome da pessoa ou uma lembrança do ano. Uma frase pronta fica muito mais carinhosa assim.
 - **Seja breve no grupo:** mensagens curtas são lidas por todo mundo. Textos longos ficam melhores no privado.
 - **Combine com uma foto:** a frase vira legenda de uma foto da ceia, da árvore ou da família.
-- **Use letras diferentes com moderação:** uma palavra em cursiva ou negrito destaca sem atrapalhar a leitura.
+- **Use letras diferentes com moderação:** uma palavra em cursiva ou [negrito](/letras-em-negrito) destaca sem atrapalhar a leitura.
 - **Teste os símbolos:** se alguém vir quadradinhos, troque o estilo. Entenda em [por que as letras diferentes viram quadradinhos](/blog/letras-diferentes-quadradinhos-unicode).
 
 ## Perguntas frequentes

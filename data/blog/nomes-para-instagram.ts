@@ -9,7 +9,7 @@ export const nomesParaInstagram: BlogPost = {
   title: "Nomes para Instagram: 50 ideias de nome de perfil com letras diferentes",
   metaTitle: "Nomes para Instagram: 50 Ideias com Letras Diferentes",
   description:
-    "50 nomes para Instagram prontos para copiar: femininos, masculinos, aesthetic, com símbolos e para perfil profissional, com letras diferentes no nome do perfil.",
+    "50 nomes para Instagram prontos para copiar: femininos, masculinos, aesthetic, com símbolos e para perfil profissional, com letras diferentes no nome.",
   excerpt: "50 ideias de nome de perfil com letras diferentes: femininos, masculinos, aesthetic, com símbolos e para loja.",
   datePublished: "2026-11-29",
   cover: {
@@ -50,7 +50,7 @@ Ou seja: as ideias abaixo são para o campo **Nome**. O @ continua simples, como
 
 ## Nomes masculinos para Instagram
 
-Negrito, gótica e letras com contorno passam uma imagem mais forte, sem deixar de ser fáceis de ler.
+[Negrito](/letras-em-negrito), gótica e letras com contorno passam uma imagem mais forte, sem deixar de ser fáceis de ler.
 
 + ${t("negrito-sem-serifa", "Pedro Lima")}
 + ${t("gotica-negrito", "Gabriel")}

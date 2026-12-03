@@ -208,7 +208,10 @@ export default function HomePage() {
             </p>
             <p>
               <strong>WhatsApp:</strong> use no seu nome, no recado (status de texto) e nas
-              mensagens. Os estilos aparecem para quem tem um celular atualizado.
+              mensagens. Os estilos aparecem para quem tem um celular atualizado. Veja o passo a passo em{" "}
+              <Link href="/letras-para-whatsapp">letras para WhatsApp</Link> e mensagens prontas nas{" "}
+              <Link href="/blog/frases-de-aniversario">frases de aniversário</Link> e nas{" "}
+              <Link href="/blog/frases-de-natal-e-ano-novo">frases de Natal e Ano Novo</Link>.
             </p>
             <p>
               <strong>Free Fire e outros jogos:</strong> monte um nick com letras e símbolos e cole

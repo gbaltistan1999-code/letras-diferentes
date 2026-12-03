@@ -310,7 +310,8 @@ export default function NickGeneratorPage() {
               </li>
               <li>
                 <strong>Instagram e TikTok:</strong> use no campo Nome, não no @. Combine com as{" "}
-                <Link href="/letras-para-instagram">letras para Instagram</Link>.
+                <Link href="/letras-para-instagram">letras para Instagram</Link> e veja ideias em{" "}
+                <Link href="/blog/nomes-para-instagram">nomes para Instagram</Link>.
               </li>
             </ul>
           </div>

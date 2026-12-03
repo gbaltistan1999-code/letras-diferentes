@@ -9,7 +9,7 @@ export const nomesParaRoblox: BlogPost = {
   title: "Nomes para Roblox: 60 ideias de nick para copiar",
   metaTitle: "Nomes para Roblox: 60 Ideias de Nick para Copiar",
   description:
-    "60 nomes para Roblox prontos para copiar: nicks masculinos, femininos, fofos, engraçados e em inglês que o Roblox aceita, além de versões com letras diferentes.",
+    "60 nomes para Roblox para copiar: nicks masculinos, femininos, fofos, engraçados e em inglês que o Roblox aceita, além de versões com letras diferentes.",
   excerpt:
     "60 ideias de nome para Roblox que o jogo aceita: masculinos, femininos, aesthetic, engraçados, em inglês e para dupla, com as regras do nome de usuário.",
   datePublished: "2026-12-03",
@@ -125,7 +125,7 @@ O Roblox não aceita letras estilizadas no nome de usuário, mas você pode usar
 + ${t("espacado-aesthetic", "Soft Bunny")}
 + ${t("bolhas", "Cherry Bloom")}
 
-Quer outro estilo? Digite o seu nick no [gerador de nick](/gerador-de-nick) e compare dezenas de combinações. Para o Discord, veja também os [nomes para Discord](/nomes-para-discord).
+Quer outro estilo? Digite o seu nick no [gerador de nick](/gerador-de-nick) e compare dezenas de combinações. Para o Discord, veja também os [nomes para Discord](/nomes-para-discord). E se você também joga Free Fire, lá as letras diferentes funcionam no nick: veja os [nomes para Free Fire](/blog/nomes-para-free-fire).
 
 ## Como criar um nome único para Roblox
 
@@ -156,6 +156,7 @@ Quer outro estilo? Digite o seu nick no [gerador de nick](/gerador-de-nick) e co
 
 - **Sem acento e sem ç:** escreva "Capitao" e "Cacador". O nome de usuário não aceita esses caracteres.
 - **Sem dados pessoais:** não use o seu nome completo, sobrenome, idade ou cidade. O Roblox pode recusar, e é mais seguro assim.
+- **Nome invisível não funciona:** o filtro do Roblox recusa a maioria dos caracteres invisíveis. O [nome invisível](/nome-invisivel) funciona melhor no Free Fire e no WhatsApp.
 - **Nada ofensivo:** palavrões e nomes que imitam a equipe do Roblox são bloqueados pelo filtro.
 - **Fácil de digitar:** os seus amigos precisam conseguir te achar na busca. Evite trocar letras por números demais, como "N1nj4V3l0z".
 - **Mesmo nome em todo lugar:** usar o mesmo nick no Roblox, no Discord e no TikTok ajuda as pessoas a te reconhecerem.

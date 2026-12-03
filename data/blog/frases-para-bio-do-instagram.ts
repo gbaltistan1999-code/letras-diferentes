@@ -147,6 +147,6 @@ Use um estilo só em parte da bio, como o seu nome ou uma palavra-chave, para de
 - **Acessibilidade:** leitores de tela podem ler letras estilizadas de forma confusa. Use os estilos como enfeite.
 - **Compatibilidade:** se algum estilo virar quadradinho, entenda o porquê em [por que as letras diferentes viram quadradinhos](/blog/letras-diferentes-quadradinhos-unicode).
 
-Quer testar outros estilos? Digite sua frase no [gerador de letras diferentes](/) e escolha entre dezenas de opções. E se a frase for virar tatuagem, compare as fontes em [letras para tatuagem](/letras-para-tatuagem).
+Quer testar outros estilos? Digite sua frase no [gerador de letras diferentes](/) e escolha entre dezenas de [fontes de letras estilosas](/fontes-de-letras-estilosas). E se a frase for virar tatuagem, compare as fontes em [letras para tatuagem](/letras-para-tatuagem).
 `,
 };

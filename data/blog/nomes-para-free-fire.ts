@@ -103,6 +103,8 @@ Para quem joga na zoeira e quer arrancar uma risada do esquadrão.
 - **Teste a exibição:** se aparecer um quadradinho no lugar de alguma letra, o celular não tem aquele caractere. Entenda o motivo em [por que as letras diferentes viram quadradinhos](/blog/letras-diferentes-quadradinhos-unicode).
 - **Guarde uma cópia:** salve o nick em um bloco de notas para usar no Discord e nas redes sociais também.
 
+Joga Roblox também? Lá o nome de usuário não aceita letras diferentes, então veja os [nomes para Roblox](/blog/nomes-para-roblox) que o jogo aceita.
+
 O Letras Diferentes não tem vínculo com a Garena ou com o Free Fire. As regras e os custos de troca de nome são definidos pelo jogo e podem mudar.
 `,
 };
