@@ -23,6 +23,52 @@ export function writeFavorites(ids: string[]): void {
   }
 }
 
+/*
+ * A tiny external store so components can read favorites with React's
+ * useSyncExternalStore (no setState-in-effect, no hydration mismatch).
+ * The in-memory copy also keeps favorites working for the session when
+ * localStorage is blocked.
+ */
+const NO_FAVORITES: string[] = [];
+let current: string[] | null = null;
+const listeners = new Set<() => void>();
+
+function emit() {
+  for (const l of listeners) l();
+}
+
+function onStorage(e: StorageEvent) {
+  if (e.key !== FAVORITES_STORAGE_KEY) return;
+  current = readFavorites();
+  emit();
+}
+
+export function subscribeFavorites(listener: () => void): () => void {
+  if (listeners.size === 0) window.addEventListener("storage", onStorage);
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+    if (listeners.size === 0) window.removeEventListener("storage", onStorage);
+  };
+}
+
+/** Client snapshot: the same array until favorites change. */
+export function getFavoritesSnapshot(): string[] {
+  return (current ??= readFavorites());
+}
+
+/** Server snapshot: no favorites, so the first client render matches the HTML. */
+export function getFavoritesServerSnapshot(): string[] {
+  return NO_FAVORITES;
+}
+
+/** Toggles a favorite, saves it and notifies every subscribed component. */
+export function toggleStoredFavorite(id: string): void {
+  current = toggleFavorite(getFavoritesSnapshot(), id);
+  writeFavorites(current);
+  emit();
+}
+
 /** Adds the id if missing, removes it if present. */
 export function toggleFavorite(ids: string[], id: string): string[] {
   return ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id];

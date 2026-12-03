@@ -1,9 +1,14 @@
 "use client";
 
 import { Heart, Lock, Plus, Shuffle, X } from "lucide-react";
-import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
+import { useDeferredValue, useEffect, useId, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { ResultCard } from "@/components/ResultCard";
-import { readFavorites, toggleFavorite, writeFavorites } from "@/lib/favorites";
+import {
+  getFavoritesServerSnapshot,
+  getFavoritesSnapshot,
+  subscribeFavorites,
+  toggleStoredFavorite,
+} from "@/lib/favorites";
 import { CATEGORIES, selectStyles } from "@/lib/fonts";
 import { randomStyles } from "@/lib/random-styles";
 import type { CategoryId } from "@/types";
@@ -49,15 +54,10 @@ export function Generator({
   const hintId = useId();
   const [text, setText] = useState("");
   const [filter, setFilter] = useState<CategoryId | "todos" | "favoritos">("todos");
-  // Read after mount so the server render and the first client render match.
-  const [favorites, setFavorites] = useState<string[]>([]);
-  useEffect(() => setFavorites(readFavorites()), []);
-  const onToggleFavorite = (id: string) =>
-    setFavorites((prev) => {
-      const next = toggleFavorite(prev, id);
-      writeFavorites(next);
-      return next;
-    });
+  // The server snapshot is empty, so the server render and hydration match;
+  // saved favorites appear right after.
+  const favorites = useSyncExternalStore(subscribeFavorites, getFavoritesSnapshot, getFavoritesServerSnapshot);
+  const onToggleFavorite = toggleStoredFavorite;
   // Off by default: accented letters stay plain so they display correctly everywhere.
   const [styleAccents, setStyleAccents] = useState(false);
 
