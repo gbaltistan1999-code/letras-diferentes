@@ -5,7 +5,8 @@ import { Faq } from "@/components/Faq";
 import { Generator } from "@/components/Generator";
 import { JsonLd } from "@/components/JsonLd";
 import { blogPosts } from "@/data/blog";
-import { navPages } from "@/data/style-pages";
+import { hubGroups } from "@/data/hub";
+import { getNavPage } from "@/data/style-pages";
 import { homeFaqs } from "@/data/faqs";
 import { CATEGORIES, getStyle, STYLES } from "@/lib/fonts";
 import { buildMetadata, webApplicationSchema } from "@/lib/seo";
@@ -16,6 +17,18 @@ const styleCountLabel = Math.floor(STYLES.length / 10) * 10;
 const description = `Mais de ${styleCountLabel} estilos de letras diferentes e fonte de letras bonitas para copiar e colar no Instagram, WhatsApp, Free Fire e TikTok. Grátis e sem cadastro.`;
 
 export const metadata = buildMetadata({ title, description, path: "/", absoluteTitle: true });
+
+/**
+ * Posts pinned to the homepage "Do blog" box (e.g. seasonal ones), shown first.
+ * The rest of the 6 slots are filled with the newest posts.
+ * Remove "frases-de-natal-e-ano-novo" in January.
+ */
+const PINNED_POSTS = ["frases-de-natal-e-ano-novo"];
+const HOME_POST_COUNT = 6;
+const homePosts = [
+  ...PINNED_POSTS.map((slug) => blogPosts.find((p) => p.slug === slug)).filter((p) => p !== undefined),
+  ...blogPosts.filter((p) => !PINNED_POSTS.includes(p.slug)),
+].slice(0, HOME_POST_COUNT);
 
 const linkDescriptions: Record<string, string> = {
   "letras-cursivas": "Estilo manuscrito, cursiva em negrito e itálico.",
@@ -225,6 +238,16 @@ export default function HomePage() {
               Assim como no Instagram, o nome de usuário só aceita caracteres comuns.
             </p>
             <p>
+              <strong>Discord:</strong> o nome de exibição e o apelido do servidor aceitam letras
+              diferentes e símbolos; o nome de usuário, não. Veja ideias em{" "}
+              <Link href="/nomes-para-discord">nomes para Discord</Link>.
+            </p>
+            <p>
+              <strong>Roblox:</strong> o nome de usuário só aceita letras sem acento, números e um
+              sublinhado, e o filtro recusa a maioria das letras estilizadas. Veja{" "}
+              <Link href="/blog/nomes-para-roblox">nomes para Roblox</Link> que o jogo aceita.
+            </p>
+            <p>
               <strong>Facebook:</strong> use em publicações, comentários e na bio. Para o nome do
               perfil, a rede costuma recusar caracteres especiais.
             </p>
@@ -358,21 +381,33 @@ export default function HomePage() {
 
         <Faq items={homeFaqs} />
 
-        <LinkGrid
-          heading="Estilos e guias por tema"
-          id="estilos"
-          links={navPages.map((p) => ({
-            href: `/${p.slug}`,
-            label: p.navLabel,
-            description: linkDescriptions[p.slug],
-          }))}
-        />
+        <section aria-labelledby="estilos" className="mt-14">
+          <H2 id="estilos">Estilos e guias por tema</H2>
+          {hubGroups.map((g) => (
+            <LinkGrid
+              key={g.id}
+              level={3}
+              heading={g.heading}
+              id={`estilos-${g.id}`}
+              links={g.items.map((i) => ({
+                href: `/${i.slug}`,
+                label: getNavPage(i.slug)?.navLabel ?? i.slug,
+                description: linkDescriptions[i.slug],
+              }))}
+            />
+          ))}
+        </section>
 
         <LinkGrid
           heading="Do blog"
           id="do-blog"
-          links={blogPosts.slice(0, 3).map((p) => ({ href: `/blog/${p.slug}`, label: p.title, description: p.excerpt ?? p.description }))}
+          links={homePosts.map((p) => ({ href: `/blog/${p.slug}`, label: p.title, description: p.excerpt ?? p.description }))}
         />
+        <p className="mt-4">
+          <Link href="/blog" className="font-semibold text-accent hover:underline">
+            Ver todos os artigos do blog
+          </Link>
+        </p>
 
         <section aria-labelledby="conclusao" className="rounded-2xl bg-warm p-6">
           <H2 id="conclusao">Pronto para deixar seu texto com outra cara?</H2>

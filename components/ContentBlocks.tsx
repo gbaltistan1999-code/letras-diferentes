@@ -106,16 +106,20 @@ export function LinkGrid({
   heading,
   links,
   id = "veja-tambem",
+  level = 2,
 }: {
   heading: string;
   links: { href: string; label: string; description?: string }[];
   id?: string;
+  /** 3 renders a smaller sub-grid under an existing h2 (e.g. grouped links). */
+  level?: 2 | 3;
 }) {
+  const Heading = level === 3 ? "h3" : "h2";
   return (
-    <section aria-labelledby={id} className="mt-14">
-      <h2 id={id} className="text-2xl font-semibold tracking-tight">
+    <section aria-labelledby={id} className={level === 3 ? "mt-8" : "mt-14"}>
+      <Heading id={id} className={level === 3 ? "text-lg font-semibold" : "text-2xl font-semibold tracking-tight"}>
         {heading}
-      </h2>
+      </Heading>
       <ul className="mt-5 grid gap-3 sm:grid-cols-2">
         {links.map((l) => (
           // Only the label is the link (clean anchor text for SEO); the

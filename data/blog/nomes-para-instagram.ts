@@ -35,7 +35,7 @@ Ou seja: as ideias abaixo são para o campo **Nome**. O @ continua simples, como
 
 ## Nomes femininos para Instagram
 
-[Cursivas](/letras-cursivas), corações e brilhos são os estilos preferidos para perfis femininos.
+[Cursivas](/letras-cursivas) e [letras bonitas](/letras-bonitas), com corações e brilhos, são os estilos preferidos para perfis femininos.
 
 + ${t("coracoes", "Luna")}
 + ${t("cursiva-negrito", "Bia Oliveira")}
@@ -126,7 +126,7 @@ Os nomes dos menus podem mudar um pouco conforme a versão do app, mas o caminho
 - **Troque com calma:** o Instagram limita quantas vezes você pode mudar o nome em pouco tempo (hoje, duas vezes a cada 14 dias). Teste a ideia antes de salvar.
 - **Teste em outro celular:** se aparecer um quadradinho no lugar de alguma letra, o aparelho não tem aquele caractere. Entenda o motivo em [por que as letras diferentes viram quadradinhos](/blog/letras-diferentes-quadradinhos-unicode).
 
-Gostou de algum estilo e quer usar também no WhatsApp ou em jogos? As mesmas letras funcionam no [WhatsApp](/letras-para-whatsapp), no [TikTok](/letras-para-tiktok) e no [gerador de nick](/gerador-de-nick).
+Gostou de algum estilo e quer usar também no WhatsApp ou em jogos? As mesmas letras funcionam no [WhatsApp](/letras-para-whatsapp), no [TikTok](/letras-para-tiktok) e no [gerador de nick](/gerador-de-nick). Para ver todos os estilos de uma vez, use o [gerador de letras diferentes](/).
 
 O Letras Diferentes não tem vínculo com o Instagram ou com a Meta. As regras do app para nomes podem mudar.
 `,

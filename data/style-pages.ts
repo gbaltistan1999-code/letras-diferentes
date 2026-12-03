@@ -1337,16 +1337,17 @@ export const stylePages: StylePage[] = [
       {
         heading: "Símbolos mais usados em nicks",
         paragraphs: [
-          "꧁ ꧂ (molduras), 亗 e 乂 (símbolos orientais), 彡 e ★ (estrelas), ツ, ♛ e ☠ estão entre os enfeites mais comuns. Você encontra todos eles para copiar na página de símbolos, e pode combiná-los com qualquer estilo do gerador.",
+          "꧁ ꧂ (molduras), 亗 e 乂 (símbolos orientais), 彡 e ★ (estrelas), ツ, ♛ e ☠ estão entre os enfeites mais comuns. Você encontra todos eles para copiar na página de [símbolos](/simbolos), e pode combiná-los com qualquer estilo do gerador.",
+          "Precisa de ideias prontas? Veja mais de 100 [nomes para Free Fire feminino](/nomes-para-free-fire-feminino) e [masculino](/nomes-para-free-fire-masculino), as [40 ideias de nick](/blog/nomes-para-free-fire) do blog ou monte combinações no [gerador de nick](/gerador-de-nick). Para deixar o nick em branco, use o [nome invisível](/nome-invisivel).",
         ],
       },
       {
         heading: "Dicas para um nick que todo mundo consegue ler",
         list: [
           "Use o enfeite nas pontas e mantenha o nome no meio legível.",
-          "Prefira estilos em negrito ou versalete, que aparecem bem em telas pequenas.",
+          "Prefira estilos em [negrito](/letras-em-negrito) ou [versalete](/letras-pequenas), que aparecem bem em telas pequenas.",
           "Evite estilos de cabeça para baixo ou muito carregados: outros jogadores podem não conseguir te encontrar ou te adicionar.",
-          "Guarde uma cópia do nick em um bloco de notas para usar em outros jogos ou nas redes sociais.",
+          "Guarde uma cópia do nick em um bloco de notas para usar em outros jogos ou nas redes sociais. No Roblox as regras são outras: veja os [nomes para Roblox](/blog/nomes-para-roblox).",
         ],
       },
     ],
