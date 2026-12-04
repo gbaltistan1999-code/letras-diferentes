@@ -5,17 +5,17 @@ import type { BlogPost } from "@/types";
 const t = (id: string, text: string) => getStyle(id).transform(text, { accents: "plain" });
 
 const aniversarioStyled = [
-  `🎂 ${t("cursiva-negrito", "Feliz aniversario")} 🎉`,
-  `✨ ${t("versalete", "Parabens pra voce")} ✨`,
-  `🎈 ${t("negrito-sem-serifa", "Feliz aniversario")} 🎈 Muitas felicidades!`,
-  `${t("coracoes", "Feliz aniversario")}`,
-  `🥳 ${t("negrito-italico", "Hoje o dia e seu")} 🥳`,
+  `🎂 ${t("cursiva-negrito", "Feliz aniversário")} 🎉`,
+  `✨ ${t("versalete", "Parabéns pra você")} ✨`,
+  `🎈 ${t("negrito-sem-serifa", "Feliz aniversário")} 🎈 Muitas felicidades!`,
+  `${t("coracoes", "Feliz aniversário")}`,
+  `🥳 ${t("negrito-italico", "Hoje o dia é seu")} 🥳`,
   `⭐ ${t("cursiva", "Mais um ano de vida")} ⭐`,
   `🎁 ${t("gotica-negrito", "Happy Birthday")} 🎁`,
-  `${t("moldura-floral", "Parabens")}`,
-  `🎊 ${t("largura-total", "Parabens")} 🎊`,
+  `${t("moldura-floral", "Parabéns")}`,
+  `🎊 ${t("largura-total", "Parabéns")} 🎊`,
   `💖 ${t("cursiva-negrito", "Que seu dia seja lindo")} 💖`,
-  `${t("estrelas", "Feliz aniversario")}`,
+  `${t("estrelas", "Feliz aniversário")}`,
   `👑 ${t("versalete", "Aniversariante do dia")} 👑`,
 ];
 
