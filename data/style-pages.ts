@@ -1052,8 +1052,8 @@ export const stylePages: StylePage[] = [
         heading: "Nomes e nicks em letras pequenas",
         image: {
           src: "/images/letras-pequenas.webp",
-          alt: "Mão segurando um celular com um perfil com o nome MARIA CLARA em letras maiúsculas finas e espaçadas e uma bio curta, ao lado de flores cor-de-rosa e livros",
-          caption: "Letras pequenas e maiúsculas deixam o nome do perfil discreto e elegante.",
+          alt: "Mão segurando um celular com um perfil com o nome ᴍᴀʀɪᴀ ᴄʟᴀʀᴀ em letras pequenas (versalete) e uma bio curta, ao lado de flores cor-de-rosa e livros",
+          caption: "Em versalete, o nome do perfil fica discreto e elegante.",
         },
         paragraphs: ["O versalete deixa o nome com cara minimalista, ótimo para perfis e nicks discretos:"],
         copy: [
