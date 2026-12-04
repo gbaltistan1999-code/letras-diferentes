@@ -418,6 +418,11 @@ export const stylePages: StylePage[] = [
       },
       {
         heading: "O mesmo nome em vários estilos",
+        image: {
+          src: "/images/nome-personalizado.webp",
+          alt: "Mão segurando um celular com o nome Lucas escrito em quatro estilos, cursiva, gótica, letras em círculos e com estrelas, cada um com um botão Copiar",
+          caption: "O mesmo nome em vários estilos: é só escolher e copiar.",
+        },
         paragraphs: ["Veja como um nome simples muda de personalidade só trocando o estilo:"],
         copy: [
           { text: t("cursiva", "Ana"), label: "Cursiva: perfis delicados e românticos" },
@@ -626,6 +631,11 @@ export const stylePages: StylePage[] = [
       },
       {
         heading: "Letras estilosas para Instagram",
+        image: {
+          src: "/images/fontes-de-letras-estilosas.webp",
+          alt: "Mão segurando um celular com um story de Instagram com a palavra Estilo em letra cursiva decorada entre estrelas, cercado de letras coloridas A, B, C e D e brilhos",
+          caption: "Uma palavra estilosa no story chama atenção sem precisar de muito texto.",
+        },
         paragraphs: [
           "No Instagram, as letras estilosas ficam ótimas no campo Nome, na bio, nas legendas e nos títulos dos destaques. Uma dica: use o estilo em uma ou duas palavras e deixe o resto em letra normal. Assim o perfil fica bonito e continua fácil de ler.",
         ],
@@ -782,6 +792,11 @@ export const stylePages: StylePage[] = [
       },
       {
         heading: "Onde as letras em negrito funcionam",
+        image: {
+          src: "/images/letras-em-negrito.webp",
+          alt: "Mão segurando um celular com a mensagem PROMOÇÃO HOJE! em letras grossas e Só até as 18h em uma conversa, ao lado de sacolas de compras, etiquetas de preço e caixas de presente",
+          caption: "Em negrito, a parte mais importante da mensagem chama atenção primeiro.",
+        },
         list: [
           "**Instagram:** bio, nome do perfil, legendas, comentários e Stories. Só o nome de usuário (o @) não aceita. Veja mais em [letras para Instagram](/letras-para-instagram).",
           "**WhatsApp:** em mensagens, nome, recado e status. Nas mensagens, o app também tem o negrito próprio, com *asteriscos*. Veja o guia de [como mudar a fonte do WhatsApp](/blog/como-mudar-a-fonte-do-whatsapp).",
@@ -899,6 +914,11 @@ export const stylePages: StylePage[] = [
       },
       {
         heading: "Nomes e nicks em letra gótica",
+        image: {
+          src: "/images/letras-goticas.webp",
+          alt: "Mão segurando um celular com um perfil em modo escuro com o nome Raven em letra gótica branca, ao lado de rosas pretas, uma lua crescente e fumaça roxa",
+          caption: "A letra gótica combina com perfis dark e nicks com personalidade forte.",
+        },
         paragraphs: ["Prontos para o jogo, o Discord ou o perfil:"],
         copy: [
           t("gotica-negrito", "Lobo"),
@@ -1030,6 +1050,11 @@ export const stylePages: StylePage[] = [
       },
       {
         heading: "Nomes e nicks em letras pequenas",
+        image: {
+          src: "/images/letras-pequenas.webp",
+          alt: "Mão segurando um celular com um perfil com o nome MARIA CLARA em letras maiúsculas finas e espaçadas e uma bio curta, ao lado de flores cor-de-rosa e livros",
+          caption: "Letras pequenas e maiúsculas deixam o nome do perfil discreto e elegante.",
+        },
         paragraphs: ["O versalete deixa o nome com cara minimalista, ótimo para perfis e nicks discretos:"],
         copy: [
           t("versalete", "Luna"),
@@ -1430,6 +1455,11 @@ export const stylePages: StylePage[] = [
       },
       {
         heading: "Frases engraçadas com texto riscado",
+        image: {
+          src: "/images/letras-riscadas.webp",
+          alt: "Mão segurando um celular com a mensagem Estou de dieta férias, com a palavra dieta riscada, em uma conversa, ao lado de uma rosquinha e uma fatia de bolo",
+          caption: "O texto riscado é perfeito para piadas: risque uma palavra e escreva outra no lugar.",
+        },
         paragraphs: ["O truque clássico: riscar uma palavra e escrever a verdade ao lado. Copie e use na bio, no status ou na legenda:"],
         copy: [
           { text: `Estou de ${t("riscado", "dieta")} férias` },
@@ -1576,6 +1606,11 @@ export const stylePages: StylePage[] = [
       },
       {
         heading: "Quais símbolos usar em cada lugar",
+        image: {
+          src: "/images/simbolos.webp",
+          alt: "Mão segurando um celular com uma grade de símbolos para copiar, com estrelas, corações, setas, coroas e molduras decorativas, ao lado de corações e estrelas",
+          caption: "Estrelas, corações, setas e coroas são os símbolos mais usados em nomes e bios.",
+        },
         list: [
           "**Nick de Free Fire e jogos:** 亗, 乂, ×͜×, 么, 〆 e ꧁ ꧂ são os favoritos. Lembre que cada símbolo conta no limite de caracteres. Veja os [nomes para Free Fire masculino](/nomes-para-free-fire-masculino) e [feminino](/nomes-para-free-fire-feminino).",
           "**Bio do Instagram:** os símbolos aesthetic (⋆｡˚, ✧˖°, ୨୧) e os divisores (•, ─) organizam a bio em linhas. Veja as [letras para Instagram](/letras-para-instagram).",
