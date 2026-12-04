@@ -10,7 +10,7 @@ import { Markdown } from "@/components/Markdown";
 import { AuthorAvatar } from "@/components/AuthorAvatar";
 import { AuthorBox } from "@/components/AuthorBox";
 import { authorPath, getAuthor } from "@/data/authors";
-import { blogPosts, formatDate, getBlogPost } from "@/data/blog";
+import { blogPosts, formatDate, getBlogPost, getRelatedPosts } from "@/data/blog";
 import { faqFromBlocks, parseMarkdown, readingMinutes } from "@/lib/markdown";
 import { blogPostingSchema, buildMetadata, faqSchema } from "@/lib/seo";
 
@@ -45,7 +45,7 @@ export default async function BlogPostPage({ params }: Props) {
   const blocks = parseMarkdown(post.body);
   const faqs = faqFromBlocks(blocks);
   const toc = blocks.flatMap((b) => (b.type === "h2" ? [b] : []));
-  const others = blogPosts.filter((p) => p.slug !== post.slug);
+  const others = getRelatedPosts(post);
 
   return (
     <div className="mx-auto max-w-3xl px-4 pt-6 sm:pt-8">

@@ -112,6 +112,11 @@ export const stylePages: StylePage[] = [
       },
       {
         heading: "Onde usar letras cursivas",
+        image: {
+          src: "/images/letras-cursivas.webp",
+          alt: "Mão segurando um celular com um post de selfie no espelho e a legenda Minha melhor companhia em letra cursiva, cercado de flores, brilhos e uma borboleta",
+          caption: "Uma legenda curta em letra cursiva deixa o post mais delicado.",
+        },
         list: [
           "**Instagram:** no nome do perfil, na bio, nas legendas e nos Stories. Só o @ não aceita. Veja o passo a passo em [letras para Instagram](/letras-para-instagram).",
           "**WhatsApp:** no nome, no recado, no status e nas mensagens. Veja as [letras para WhatsApp](/letras-para-whatsapp).",
@@ -253,6 +258,11 @@ export const stylePages: StylePage[] = [
       },
       {
         heading: "Frases bonitas para copiar",
+        image: {
+          src: "/images/letras-bonitas.webp",
+          alt: "Mão segurando um celular com a mensagem Te amo em letra cursiva entre corações em uma conversa, ao lado de flores cor-de-rosa e corações",
+          caption: "Letras bonitas com corações deixam uma mensagem de amor ainda mais especial.",
+        },
         copy: [
           { text: t("coracoes", "Te amo"), label: "Amor" },
           { text: `☀️ ${t("cursiva-negrito", "Bom dia")} ☀️`, label: "Bom dia" },
@@ -1174,6 +1184,11 @@ export const stylePages: StylePage[] = [
       },
       {
         heading: "Letras para nome do Instagram",
+        image: {
+          src: "/images/letras-para-instagram.webp",
+          alt: "Mão segurando um celular com um perfil de Instagram com o nome Bia em letra cursiva entre brilhos e uma bio de três linhas com emojis, ao lado de flores e uma câmera",
+          caption: "O nome em letra cursiva se destaca no topo do perfil; a bio fica em texto comum.",
+        },
         paragraphs: [
           "O campo “Nome” aparece em negrito no topo do perfil e também nas buscas. Você pode usar letras diferentes nele sem problema. O @ (nome de usuário), porém, só aceita letras normais, números, ponto e underline. Uma dica: mantenha seu nome real legível, porque é por ele que as pessoas pesquisam você. Precisa de inspiração? Veja 50 [nomes para Instagram](/blog/nomes-para-instagram) prontos para copiar.",
         ],
@@ -1314,6 +1329,11 @@ export const stylePages: StylePage[] = [
     sections: [
       {
         heading: "Como trocar o nick no Free Fire?",
+        image: {
+          src: "/images/letras-para-free-fire.webp",
+          alt: "Duas mãos segurando um celular na horizontal com o lobby de um jogo de battle royale, um personagem de roupa roxa ao lado de um lobo e o nick Lobo com enfeites no topo da tela",
+          caption: "Um nick curto com enfeites nas pontas fica legível no lobby e no ranking.",
+        },
         steps: [
           "Crie o nick aqui no gerador e toque em “Copiar”.",
           "Abra o Free Fire e toque na sua foto de perfil, no canto da tela inicial.",

@@ -1,11 +1,12 @@
 import { blogPosts } from "@/data/blog";
+import { stylePages } from "@/data/style-pages";
 import { parseMarkdown } from "@/lib/markdown";
 
 /**
- * Content images per page, for the image entries in the sitemap. Blog posts are
- * read automatically (cover + images in the body); add the images of other pages
- * here when you put a new image on them. data/page-images.test.ts checks that
- * every file exists in /public.
+ * Content images per page, for the image entries in the sitemap. Blog posts
+ * (cover + images in the body) and style pages (section `image`) are read
+ * automatically; add the images of the other pages here when you put a new
+ * image on them. data/page-images.test.ts checks that every file exists in /public.
  */
 const staticPageImages: Record<string, string[]> = {
   "/": ["/images/letras-diferentes-estilos.webp", "/images/onde-usar-letras-diferentes.webp"],
@@ -25,5 +26,13 @@ function blogImages(): Record<string, string[]> {
   );
 }
 
+function stylePageImages(): Record<string, string[]> {
+  return Object.fromEntries(
+    stylePages
+      .map((p) => [`/${p.slug}`, p.sections.flatMap((s) => (s.image ? [s.image.src] : []))] as const)
+      .filter(([, images]) => images.length > 0),
+  );
+}
+
 /** Site-relative image paths for a page path ("/", "/letras-para-tiktok", "/blog/…"). */
-export const pageImages: Record<string, string[]> = { ...staticPageImages, ...blogImages() };
+export const pageImages: Record<string, string[]> = { ...staticPageImages, ...stylePageImages(), ...blogImages() };

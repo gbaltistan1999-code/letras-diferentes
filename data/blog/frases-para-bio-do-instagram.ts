@@ -5,6 +5,7 @@ const t = (styleId: string, text: string) => getStyle(styleId).transform(text);
 
 export const frasesParaBio: BlogPost = {
   slug: "frases-para-bio-do-instagram",
+  topics: ["instagram", "frases"],
   title: "Frases para bio do Instagram: 70 ideias curtas e por nicho",
   description:
     "70 frases para bio do Instagram prontas para copiar: curtas, de fé, amor-próprio, engraçadas e bios por nicho (moda, fitness, viagens, negócios e comida).",
@@ -150,5 +151,23 @@ Use um estilo só em parte da bio, como o seu nome ou uma palavra-chave, para de
 - **Compatibilidade:** se algum estilo virar quadradinho, entenda o porquê em [por que as letras diferentes viram quadradinhos](/blog/letras-diferentes-quadradinhos-unicode).
 
 Quer testar outros estilos? Digite sua frase no [gerador de letras diferentes](/) e escolha entre dezenas de [fontes de letras estilosas](/fontes-de-letras-estilosas). E se a frase for virar tatuagem, compare as fontes em [letras para tatuagem](/letras-para-tatuagem).
+
+## Perguntas frequentes
+
+### Quantos caracteres cabem na bio do Instagram?
+
+A bio aceita até 150 caracteres. Algumas letras estilizadas e símbolos ocupam mais espaço na contagem, então uma bio toda estilizada pode passar do limite antes do esperado.
+
+### Como colocar letras diferentes na bio do Instagram?
+
+Digite a frase no gerador de [letras para Instagram](/letras-para-instagram), escolha o estilo e toque em Copiar. Depois vá em **Editar perfil > Bio**, cole e salve.
+
+### Como pular linha na bio do Instagram?
+
+Ao editar a bio no app, toque na tecla Enter (↵) do teclado. Se o seu teclado não mostrar essa tecla, escreva a bio no bloco de notas com as quebras de linha, copie e cole no Instagram.
+
+### A bio com letras diferentes aparece na busca do Instagram?
+
+Não como texto comum. O Instagram não reconhece letras estilizadas como letras normais na busca, por isso deixe o seu nome e a sua profissão também em texto comum.
 `,
 };

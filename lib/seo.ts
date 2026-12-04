@@ -157,7 +157,7 @@ export const blogPostingSchema = (opts: {
     "@type": "Organization",
     name: siteConfig.name,
     url: siteConfig.url,
-    logo: { "@type": "ImageObject", url: absoluteUrl("/logo.png") },
+    logo: { "@type": "ImageObject", url: absoluteUrl("/logo-schema.png"), width: 600, height: 140 },
   },
 });
 

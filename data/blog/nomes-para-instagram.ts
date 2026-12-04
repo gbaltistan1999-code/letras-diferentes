@@ -6,6 +6,7 @@ const t = (styleId: string, text: string) => getStyle(styleId).transform(text);
 
 export const nomesParaInstagram: BlogPost = {
   slug: "nomes-para-instagram",
+  topics: ["instagram", "nomes"],
   title: "Nomes para Instagram: 50 ideias de nome de perfil com letras diferentes",
   metaTitle: "Nomes para Instagram: 50 Ideias com Letras Diferentes",
   description:
@@ -129,5 +130,23 @@ Os nomes dos menus podem mudar um pouco conforme a versão do app, mas o caminho
 Gostou de algum estilo e quer usar também no WhatsApp ou em jogos? As mesmas letras funcionam no [WhatsApp](/letras-para-whatsapp), no [TikTok](/letras-para-tiktok) e no [gerador de nick](/gerador-de-nick). Para ver todos os estilos de uma vez, use o [gerador de letras diferentes](/).
 
 O Letras Diferentes não tem vínculo com o Instagram ou com a Meta. As regras do app para nomes podem mudar.
+
+## Perguntas frequentes
+
+### Qual a diferença entre nome e nome de usuário no Instagram?
+
+O nome aparece em negrito no topo do perfil e aceita letras diferentes, símbolos e emojis. O nome de usuário é o seu @, usado no endereço do perfil e nas marcações, e só aceita letras comuns, números, ponto e sublinhado.
+
+### Quantas vezes posso mudar o nome no Instagram?
+
+Hoje o Instagram permite mudar o nome duas vezes a cada 14 dias. Por isso, teste a ideia antes de salvar.
+
+### Posso colocar emoji no nome do Instagram?
+
+Sim. O campo de nome aceita emojis e símbolos, como ♡, ✨ e ꧁ ꧂. Só não exagere, porque um nome muito enfeitado fica difícil de ler.
+
+### Letras diferentes no nome atrapalham a busca?
+
+Podem atrapalhar. A busca do Instagram não reconhece letras estilizadas como letras comuns, então use o estilo em uma parte do nome e deixe o resto em texto normal.
 `,
 };

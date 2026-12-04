@@ -9,9 +9,9 @@ import { readingMinutes } from "@/lib/markdown";
 import { absoluteUrl, buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
 
-const title = "Blog: dicas de letras diferentes, nicks e bio";
+const title = "Blog: frases, nomes e dicas";
 const description =
-  "Dicas e ideias para usar letras diferentes: nomes para Free Fire, frases para bio do Instagram e guias para entender como as letras estilizadas funcionam.";
+  "Frases e legendas para copiar, nomes para Instagram, Free Fire e Roblox e guias de WhatsApp e Unicode, tudo com letras diferentes.";
 
 export const metadata = buildMetadata({ title, description, path: "/blog" });
 

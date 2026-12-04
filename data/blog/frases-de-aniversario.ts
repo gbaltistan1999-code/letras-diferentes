@@ -21,6 +21,7 @@ const aniversarioStyled = [
 
 export const frasesDeAniversario: BlogPost = {
   slug: "frases-de-aniversario",
+  topics: ["frases", "whatsapp", "instagram"],
   title: "Frases de aniversário: 80 mensagens para copiar (com letras diferentes)",
   metaTitle: "Frases de Aniversário: 80 Mensagens Curtas para Copiar",
   description:

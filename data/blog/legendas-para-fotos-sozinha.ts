@@ -21,6 +21,7 @@ const legendasStyled = [
 
 export const legendasParaFotosSozinha: BlogPost = {
   slug: "legendas-para-fotos-sozinha",
+  topics: ["instagram", "frases"],
   title: "Legendas para fotos sozinha: 100 frases para Instagram (com letras diferentes)",
   metaTitle: "Legendas para Fotos Sozinha: 100 Frases para Instagram",
   description:
@@ -172,6 +173,8 @@ ${legendasStyled.map((s) => `+ ${s}`).join("\n")}
 Quer escrever outra frase assim? Digite no [gerador de letras diferentes](/) e escolha o estilo. A [letra cursiva](/letras-cursivas) e as [letras bonitas](/letras-bonitas) são as que mais combinam com legendas. Para enfeitar, pegue algum dos [símbolos para copiar](/simbolos), como ✨ ☁️ 🦋 ♡.
 
 ## Como colocar a legenda na foto do Instagram
+
+![Mão segurando um celular com um post de selfie no espelho, 1.248 curtidas e a legenda Minha melhor companhia em letra cursiva entre brilhos, ao lado de flores e uma borboleta](/blog/legendas-para-fotos-sozinha-selfie.webp "Uma legenda curta com letras diferentes aparece inteira no feed.")
 
 1. Escolha a legenda e toque em **Copiar**.
 2. No Instagram, toque em **+**, escolha a foto e avance até a tela de **Legenda**.

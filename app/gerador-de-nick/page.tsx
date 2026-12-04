@@ -16,7 +16,7 @@ import type { FaqItem } from "@/types";
 const path = `/${nickPage.slug}`;
 const title = "Gerador de Nick: Crie Nicks com Letras Diferentes e Símbolos";
 const description =
-  "Gerador de nick grátis: digite seu nome e copie nicks com letras diferentes e símbolos para Free Fire, PUBG, Roblox e Instagram. Masculino, feminino e para clã.";
+  "Gerador de nick grátis: digite seu nome e copie nicks com letras diferentes e símbolos para Free Fire, PUBG, Roblox e Instagram. Masculino, feminino e clã.";
 
 export const metadata = buildMetadata({ title, description, path, absoluteTitle: true });
 

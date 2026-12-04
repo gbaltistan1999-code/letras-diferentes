@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { CopyButton } from "@/components/CopyButton";
 import { InlineContent } from "@/components/Markdown";
@@ -19,6 +20,21 @@ export function Sections({ sections }: { sections: ContentSection[] }) {
       {sections.map((section) => (
         <section key={section.heading}>
           <h2 className="text-ink">{section.heading}</h2>
+          {section.image && (
+            <figure className="my-6">
+              <Image
+                src={section.image.src}
+                alt={section.image.alt}
+                width={1200}
+                height={675}
+                sizes="(min-width: 768px) 720px, 100vw"
+                className="h-auto w-full rounded-2xl border border-line"
+              />
+              {section.image.caption && (
+                <figcaption className="mt-2 text-center text-sm text-ink-soft">{section.image.caption}</figcaption>
+              )}
+            </figure>
+          )}
           {section.paragraphs?.map((p) => (
             <p key={p}>
               <Text text={p} />

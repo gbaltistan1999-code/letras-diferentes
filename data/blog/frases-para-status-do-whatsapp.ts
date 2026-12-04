@@ -17,6 +17,7 @@ const styled = [
 
 export const frasesParaStatus: BlogPost = {
   slug: "frases-para-status-do-whatsapp",
+  topics: ["whatsapp", "frases"],
   title: "Frases para status do WhatsApp: 70 ideias curtas para copiar",
   metaTitle: "Frases para Status do WhatsApp: 70 Ideias Curtas para Copiar",
   description:

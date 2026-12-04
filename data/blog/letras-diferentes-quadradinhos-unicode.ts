@@ -5,6 +5,7 @@ const t = (styleId: string, text: string) => getStyle(styleId).transform(text);
 
 export const quadradinhosUnicode: BlogPost = {
   slug: "letras-diferentes-quadradinhos-unicode",
+  topics: ["guias"],
   title: "Por que as letras diferentes viram quadradinhos? Entenda o Unicode",
   metaTitle: "Letras diferentes viram quadradinhos? Entenda o Unicode",
   description:
@@ -74,5 +75,23 @@ O Unicode não tem versões estilizadas de letras com acento, como “á”, “
 - Atualizar o sistema e testar antes de usar evita surpresas.
 
 Quer ver na prática? Digite qualquer texto no [gerador](/) e compare os estilos. Se for usar no Instagram ou no Free Fire, veja também os guias de [letras para Instagram](/letras-para-instagram) e [letras para Free Fire](/letras-para-free-fire).
+
+## Perguntas frequentes
+
+### Por que só algumas pessoas veem quadradinhos?
+
+Porque cada aparelho tem as suas próprias fontes. Se o celular de quem recebe não tem o desenho daquele caractere, aparece um quadradinho, mesmo que no seu celular a letra apareça certinho.
+
+### Atualizar o celular resolve os quadradinhos?
+
+Na maioria das vezes, sim. As atualizações do sistema trazem fontes com mais caracteres, principalmente para símbolos e emojis mais novos.
+
+### As letras diferentes funcionam no computador?
+
+Sim. Elas funcionam no Windows, no Mac e no navegador. Só alguns acentos encaixados sobre letras estilizadas podem aparecer deslocados em certas fontes do Windows.
+
+### Letras diferentes podem ser vírus ou perigosas?
+
+Não. Elas são caracteres de texto comuns do padrão Unicode, como qualquer letra ou emoji. Não instalam nada e não executam nada no aparelho.
 `,
 };

@@ -41,8 +41,13 @@ export interface FaqItem {
   answer: string;
 }
 
+/** Blog topics, used to pick the "Leia também" posts (shared topics first). */
+export type BlogTopic = "instagram" | "whatsapp" | "jogos" | "frases" | "nomes" | "guias";
+
 export interface BlogPost {
   slug: string;
+  /** One or more topics; posts sharing more topics are shown as related. */
+  topics: BlogTopic[];
   title: string;
   /** <title> when it should differ from the H1 (keep it under ~60 characters). */
   metaTitle?: string;
@@ -70,6 +75,8 @@ export interface BlogPost {
  */
 export interface ContentSection {
   heading: string;
+  /** 1200×675 image under the heading (listed in the image sitemap automatically). */
+  image?: { src: string; alt: string; caption?: string };
   paragraphs?: string[];
   list?: string[];
   steps?: string[];

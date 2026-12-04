@@ -2,6 +2,7 @@ import type { BlogPost } from "@/types";
 
 export const nomesParaGrupoDeWhatsapp: BlogPost = {
   slug: "nomes-para-grupo-de-whatsapp",
+  topics: ["whatsapp", "nomes"],
   title: "Nomes para grupo de WhatsApp: +80 ideias criativas para copiar",
   metaTitle: "Nomes para Grupo de WhatsApp: +80 Ideias para Copiar",
   description:

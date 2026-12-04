@@ -15,7 +15,7 @@ import type { FaqItem } from "@/types";
 const path = `/${bomDiaPage.slug}`;
 const title = "Frases de Bom Dia: 100 Mensagens Curtas para Copiar";
 const description =
-  "Frases de bom dia curtas para copiar: mensagens de bom dia para família, amigos, amor, de Deus, de motivação e engraçadas, com o nome da pessoa e letras diferentes.";
+  "Frases e mensagens de bom dia para copiar: família, amigos, amor, Deus, motivação e engraçadas, com o nome da pessoa e letras diferentes.";
 
 export const metadata = buildMetadata({
   title,

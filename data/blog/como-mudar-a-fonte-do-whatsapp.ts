@@ -6,6 +6,7 @@ const t = (id: string, text: string) => getStyle(id).transform(text, { accents: 
 
 export const comoMudarAFonteDoWhatsapp: BlogPost = {
   slug: "como-mudar-a-fonte-do-whatsapp",
+  topics: ["whatsapp", "guias"],
   title: "Como mudar a fonte do WhatsApp (passo a passo completo)",
   metaTitle: "Como Mudar a Fonte do WhatsApp: Negrito, Itálico e Mais",
   description:

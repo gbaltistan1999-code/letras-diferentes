@@ -6,6 +6,7 @@ const t = (styleId: string, text: string) => getStyle(styleId).transform(text);
 
 export const nomesParaRoblox: BlogPost = {
   slug: "nomes-para-roblox",
+  topics: ["jogos", "nomes"],
   title: "Nomes para Roblox: 60 ideias de nick para copiar",
   metaTitle: "Nomes para Roblox: 60 Ideias de Nick para Copiar",
   description:

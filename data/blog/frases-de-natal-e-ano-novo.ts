@@ -30,6 +30,7 @@ const anoNovoStyled = [
 
 export const frasesDeNatalEAnoNovo: BlogPost = {
   slug: "frases-de-natal-e-ano-novo",
+  topics: ["frases", "whatsapp"],
   title: "Frases de Natal e Ano Novo: 70 mensagens para copiar (com letras diferentes)",
   metaTitle: "Frases de Natal e Ano Novo: 70 Mensagens para Copiar",
   description:

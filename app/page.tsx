@@ -19,15 +19,18 @@ const description = `Mais de ${styleCountLabel} estilos de letras diferentes e f
 export const metadata = buildMetadata({ title, description, path: "/", absoluteTitle: true });
 
 /**
- * Posts pinned to the homepage "Do blog" box (e.g. seasonal ones), shown first.
+ * Posts pinned to the homepage "Do blog" box (e.g. seasonal ones), shown first
+ * until their `until` date (YYYY-MM-DD, exclusive). The homepage is static, so a
+ * pin disappears at the first deploy on or after that date.
  * The rest of the 6 slots are filled with the newest posts.
- * Remove "frases-de-natal-e-ano-novo" in January.
  */
-const PINNED_POSTS = ["frases-de-natal-e-ano-novo"];
+const PINNED_POSTS: { slug: string; until: string }[] = [{ slug: "frases-de-natal-e-ano-novo", until: "2027-01-07" }];
 const HOME_POST_COUNT = 6;
+const today = new Date().toISOString().slice(0, 10);
+const activePins = PINNED_POSTS.filter((p) => today < p.until).map((p) => p.slug);
 const homePosts = [
-  ...PINNED_POSTS.map((slug) => blogPosts.find((p) => p.slug === slug)).filter((p) => p !== undefined),
-  ...blogPosts.filter((p) => !PINNED_POSTS.includes(p.slug)),
+  ...activePins.map((slug) => blogPosts.find((p) => p.slug === slug)).filter((p) => p !== undefined),
+  ...blogPosts.filter((p) => !activePins.includes(p.slug)),
 ].slice(0, HOME_POST_COUNT);
 
 const linkDescriptions: Record<string, string> = {

@@ -6,6 +6,7 @@ const t = (styleId: string, text: string) => getStyle(styleId).transform(text);
 
 export const nomesParaFreeFire: BlogPost = {
   slug: "nomes-para-free-fire",
+  topics: ["jogos", "nomes"],
   title: "Nomes para Free Fire: 40 ideias de nick com letras diferentes",
   description:
     "40 ideias de nomes para Free Fire prontas para copiar: nicks com letras diferentes e símbolos, femininos, masculinos, curtos e engraçados.",
@@ -106,5 +107,23 @@ Para quem joga na zoeira e quer arrancar uma risada do esquadrão.
 Joga Roblox também? Lá o nome de usuário não aceita letras diferentes, então veja os [nomes para Roblox](/blog/nomes-para-roblox) que o jogo aceita.
 
 O Letras Diferentes não tem vínculo com a Garena ou com o Free Fire. As regras e os custos de troca de nome são definidos pelo jogo e podem mudar.
+
+## Perguntas frequentes
+
+### Quantos caracteres pode ter o nick do Free Fire?
+
+O campo de nick costuma aceitar até 12 caracteres, e alguns símbolos estilizados contam como mais de um. Confira o contador na tela de troca de nome antes de confirmar.
+
+### Quanto custa trocar o nick no Free Fire?
+
+A troca normalmente não é gratuita: o jogo pede diamantes ou um item de troca de nome. O valor pode mudar, então confira a informação mostrada dentro do jogo.
+
+### Por que o Free Fire recusou meu nick com símbolo?
+
+O jogo pode recusar alguns caracteres especiais ou nomes longos demais. Tente outro estilo, tire um símbolo ou deixe o nome mais curto. Mais dicas em [letras para Free Fire](/letras-para-free-fire).
+
+### Como deixar o nick do Free Fire invisível ou com espaço?
+
+Use um caractere invisível no lugar do espaço ou do nome inteiro. Copie no [nome invisível](/nome-invisivel), que explica qual caractere funciona melhor no jogo.
 `,
 };
