@@ -122,7 +122,7 @@ Os nomes dos menus podem mudar um pouco conforme a versão do app, mas o caminho
 
 - **Deixe o nome legível:** as pessoas procuram você pelo nome. Letras estilizadas não são reconhecidas pela busca como letras comuns, então use o estilo em uma parte do nome e mantenha o resto em texto normal. Por exemplo: ${t("cursiva-negrito", "Bia")} Oliveira.
 - **Não exagere nos símbolos:** muitos enfeites deixam o nome difícil de ler e podem passar do limite do campo.
-- **Combine com a bio:** usar o mesmo estilo no nome e na bio deixa o perfil harmonioso. Para ideias de texto, veja as [frases para bio do Instagram](/blog/frases-para-bio-do-instagram).
+- **Combine com a bio:** usar o mesmo estilo no nome e na bio deixa o perfil harmonioso. Para ideias de texto, veja as [frases para bio do Instagram](/blog/frases-para-bio-do-instagram). Para o post, veja as [legendas para fotos sozinha](/blog/legendas-para-fotos-sozinha).
 - **Troque com calma:** o Instagram limita quantas vezes você pode mudar o nome em pouco tempo (hoje, duas vezes a cada 14 dias). Teste a ideia antes de salvar.
 - **Teste em outro celular:** se aparecer um quadradinho no lugar de alguma letra, o aparelho não tem aquele caractere. Entenda o motivo em [por que as letras diferentes viram quadradinhos](/blog/letras-diferentes-quadradinhos-unicode).
 

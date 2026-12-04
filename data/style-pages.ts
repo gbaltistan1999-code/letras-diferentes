@@ -1181,7 +1181,7 @@ export const stylePages: StylePage[] = [
       {
         heading: "Letras para legendas e comentários",
         paragraphs: [
-          "As letras diferentes também funcionam em legendas, comentários e Stories. Use em títulos de posts, listas ou para destacar uma frase importante. Evite escrever a legenda inteira estilizada, porque fica difícil de ler, principalmente para quem usa leitor de tela.",
+          "As letras diferentes também funcionam em legendas, comentários e Stories. Use em títulos de posts, listas ou para destacar uma frase importante. Evite escrever a legenda inteira estilizada, porque fica difícil de ler, principalmente para quem usa leitor de tela. Precisa de ideias? Veja 100 [legendas para fotos sozinha](/blog/legendas-para-fotos-sozinha).",
         ],
       },
       {
@@ -1281,7 +1281,7 @@ export const stylePages: StylePage[] = [
       },
     ],
     related: ["letras-para-tiktok", "letras-para-whatsapp", "nome-personalizado", "letras-bonitas", "letras-pequenas", "letras-cursivas", "letras-riscadas"],
-    relatedPosts: ["nomes-para-instagram", "frases-para-bio-do-instagram"],
+    relatedPosts: ["nomes-para-instagram", "frases-para-bio-do-instagram", "legendas-para-fotos-sozinha"],
   },
 
   /* ------------------------------------------------------------------ */

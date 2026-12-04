@@ -49,6 +49,8 @@ A bio do Instagram tem só 150 caracteres para dizer quem você é. Uma frase cu
 + Gosto de quem eu estou me tornando.
 + Paz é o meu luxo.
 
+Para a legenda da foto, veja as [legendas para fotos sozinha](/blog/legendas-para-fotos-sozinha), com mais frases de autoestima.
+
 ## Frases engraçadas para bio
 
 Dica: o [texto riscado](/letras-riscadas) rende boas piadas, como “estou de d̶i̶e̶t̶a̶ férias”.
