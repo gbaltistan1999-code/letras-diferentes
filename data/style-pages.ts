@@ -357,7 +357,7 @@ export const stylePages: StylePage[] = [
           "Sim. Depois de colar, apague os símbolos que não quiser. Ou volte à página inicial e escolha um estilo sem enfeites, como a cursiva ou o negrito.",
       },
     ],
-    related: ["nome-personalizado", "simbolos", "letras-cursivas", "letras-para-instagram", "letras-para-whatsapp", "fontes-de-letras-estilosas", "letras-em-negrito"],
+    related: ["nome-personalizado", "simbolos", "letras-cursivas", "letras-para-instagram", "letras-para-whatsapp", "fontes-de-letras-estilosas", "letras-em-negrito", "frases-de-bom-dia"],
     relatedPosts: ["frases-de-aniversario", "frases-de-natal-e-ano-novo"],
   },
 
@@ -1688,6 +1688,12 @@ export const discordPage: NavPage = {
   description: "Mais de 100 nomes para Discord com letras diferentes: aesthetic, gamer, dark e fofos, nomes para servidor e canais, com gerador.",
 };
 
+export const bomDiaPage: NavPage = {
+  slug: "frases-de-bom-dia",
+  navLabel: "Frases de bom dia",
+  description: "100 frases e mensagens de bom dia para copiar, com o nome da pessoa e letras diferentes: família, amor, Deus e mais.",
+};
+
 export const alphabetPage: NavPage = {
   slug: "alfabeto-de-letras-diferentes",
   navLabel: "Alfabeto de letras diferentes",
@@ -1705,6 +1711,7 @@ export const navPages: NavPage[] = (() => {
   pages.splice(afterInstagram, 0, whatsappPage, tiktokPage);
   const afterFreeFire = pages.findIndex((p) => p.slug === "letras-para-free-fire") + 1;
   pages.splice(afterFreeFire, 0, nickPage, femNickPage, mascNickPage, discordPage, invisiblePage);
+  pages.push(bomDiaPage);
   return pages;
 })();
 

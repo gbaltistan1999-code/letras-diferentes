@@ -291,6 +291,7 @@ export default function WhatsAppLettersPage() {
           <p className="mt-3 text-ink-soft">
             Toque em Copiar e cole no recado, no status ou em uma mensagem. Quer mais ideias? Veja as{" "}
             <Link href="/blog/frases-para-status-do-whatsapp" className={link}>70 frases para status do WhatsApp</Link>, as{" "}
+            <Link href="/frases-de-bom-dia" className={link}>frases de bom dia</Link>, as{" "}
             <Link href="/blog/frases-de-aniversario" className={link}>frases de aniversário</Link> e as{" "}
             <Link href="/blog/frases-de-natal-e-ano-novo" className={link}>frases de Natal e Ano Novo</Link>.
           </p>

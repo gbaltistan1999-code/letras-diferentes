@@ -51,6 +51,7 @@ const linkDescriptions: Record<string, string> = {
   "letras-para-free-fire": "Nicks com ꧁꧂, 亗 e como trocar no jogo.",
   "letras-riscadas": "Texto riscado, cortado e sublinhado.",
   simbolos: "Estrelas, corações, flechas e enfeites.",
+  "frases-de-bom-dia": "100 mensagens com o nome da pessoa e letras diferentes.",
 };
 
 /** Main style families offered by the generator, for the "Tipos" section. */

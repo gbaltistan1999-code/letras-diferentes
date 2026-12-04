@@ -41,6 +41,8 @@ Para reunir pais, avós, tios e primos no mesmo lugar:
 + Mãe Avisou 📢
 + Herdeiros da Vovó
 
+Grupo criado? Comece o dia com uma das [mensagens de bom dia para a família](/frases-de-bom-dia).
+
 ## Nomes para grupo de amigos
 
 Para a turma do rolê, da resenha e das conversas sem fim:

@@ -60,4 +60,10 @@ export const hubGroups: HubGroup[] = [
       { slug: "nome-invisivel", example: "espacado", sample: "invisível" },
     ],
   },
+  {
+    id: "frases",
+    heading: "Frases prontas para copiar",
+    intro: "Mensagens prontas para copiar, com o nome da pessoa e o estilo de letra que você escolher.",
+    items: [{ slug: "frases-de-bom-dia", example: "cursiva-negrito", sample: "Bom dia" }],
+  },
 ];

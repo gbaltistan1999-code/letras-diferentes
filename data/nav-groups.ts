@@ -11,6 +11,7 @@ const SHORT_HEADINGS: Record<string, string> = {
   "por-estilo": "Por estilo",
   "por-plataforma": "Redes sociais e jogos",
   "nome-e-nick": "Nomes e nicks",
+  frases: "Frases prontas",
 };
 
 /**

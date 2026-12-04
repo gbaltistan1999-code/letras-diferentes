@@ -128,7 +128,7 @@ Indiretas sem briga, só para mandar o recado:
 
 ## Frases para cada dia da semana
 
-Uma para cada dia, de segunda a domingo:
+Uma para cada dia, de segunda a domingo. Para mandar logo cedo, veja também as [frases de bom dia](/frases-de-bom-dia):
 
 + Segunda-feira: respira fundo e vai.
 + Terça é só uma segunda com mais coragem.
