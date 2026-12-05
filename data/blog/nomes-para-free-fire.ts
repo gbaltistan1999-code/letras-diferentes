@@ -94,7 +94,7 @@ Para quem joga na zoeira e quer arrancar uma risada do esquadrão.
 ## Como criar um nick único
 
 1. Escolha uma palavra que combine com você: um apelido, um animal, um personagem ou o seu estilo de jogo.
-2. Digite a palavra no [gerador de letras para Free Fire](/letras-para-free-fire) e compare os estilos.
+2. Digite a palavra no [gerador de letras para Free Fire](/letras-para-free-fire) e compare os estilos. Se quiser várias combinações prontas com símbolos, use o [gerador de nick](/gerador-de-nick).
 3. Adicione um símbolo nas pontas, como ꧁ ꧂ ou 亗 — veja mais opções na página de [símbolos para copiar](/simbolos).
 4. Cole no jogo, confira a prévia e só então confirme a troca.
 

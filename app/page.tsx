@@ -62,9 +62,9 @@ const fontTypes: { name: string; example: string; sample: string; text: string; 
   { name: "Cursiva", example: "cursiva", sample: "Bom dia", href: "/letras-cursivas", text: "Lembra a escrita à mão. Ideal para nomes e frases delicadas." },
   { name: "Gótica", example: "gotica", sample: "Lenda", href: "/letras-goticas", text: "Estilo medieval (fraktur), forte e marcante. Muito usada em nicks." },
   { name: "Negrito", example: "negrito-sem-serifa", sample: "Destaque", href: "/letras-em-negrito", text: "Letras grossas para destacar uma palavra na bio ou na legenda." },
-  { name: "Itálico", example: "italico", sample: "Gratidão", text: "Letras inclinadas e discretas, boas para dar ênfase sem exagero." },
+  { name: "Itálico", example: "italico", sample: "Gratidão", href: "/alfabeto-de-letras-diferentes#alfabeto-cursivo", text: "Letras inclinadas e discretas, boas para dar ênfase sem exagero." },
   { name: "Letras pequenas", example: "versalete", sample: "Menos é mais", href: "/letras-pequenas", text: "Versalete e sobrescrito para um visual minimalista." },
-  { name: "Contorno", example: "contorno", sample: "Brasil", text: "Letras com traço duplo, de aparência moderna e geométrica." },
+  { name: "Contorno", example: "contorno", sample: "Brasil", href: "/alfabeto-de-letras-diferentes#alfabeto-especial", text: "Letras com traço duplo, de aparência moderna e geométrica." },
   { name: "Letras bonitas", example: "coracoes", sample: "Te amo", href: "/letras-bonitas", text: "Estilos com molduras, corações e estrelas para enfeitar." },
   { name: "Bolhas e riscadas", example: "bolhas", sample: "Fofura", href: "/letras-riscadas", text: "Letras dentro de círculos, além de texto riscado e sublinhado." },
 ];
