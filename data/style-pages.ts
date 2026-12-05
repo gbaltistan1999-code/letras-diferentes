@@ -16,7 +16,7 @@ export const stylePages: StylePage[] = [
   {
     slug: "letras-cursivas",
     navLabel: "Letras cursivas",
-    metaTitle: "Letras Cursivas para Copiar e Colar: Gerador de Letra Cursiva",
+    metaTitle: "Letras Cursivas para Copiar e Colar: Gerador de Cursiva",
     absoluteTitle: true,
     metaDescription:
       "Gerador de letras cursivas para copiar e colar: cursiva fina, em negrito, itálico e com corações. Para nome, bio do Instagram, WhatsApp e Free Fire. Grátis.",
@@ -722,7 +722,7 @@ export const stylePages: StylePage[] = [
         answer: "Não. A conversão acontece no seu navegador, e o texto não é enviado nem guardado.",
       },
     ],
-    related: ["nome-personalizado", "letras-cursivas", "letras-goticas", "letras-para-instagram", "letras-para-free-fire", "simbolos"],
+    related: ["nome-personalizado", "letras-cursivas", "letras-goticas", "letras-para-instagram", "letras-para-free-fire", "simbolos", "letras-para-tatuagem", "letras-riscadas"],
     relatedPosts: ["frases-para-bio-do-instagram", "nomes-para-free-fire"],
   },
 
@@ -867,7 +867,7 @@ export const stylePages: StylePage[] = [
           "Serifa são os pequenos traços nas pontas das letras, como em jornais e livros. O negrito com serifa é mais clássico e elegante; o sem serifa é mais moderno e mais fácil de ler em telas pequenas.",
       },
     ],
-    related: ["letras-para-instagram", "letras-para-whatsapp", "letras-cursivas", "letras-goticas", "letras-para-tiktok", "alfabeto-de-letras-diferentes"],
+    related: ["letras-para-instagram", "letras-para-whatsapp", "letras-cursivas", "letras-goticas", "letras-para-tiktok", "alfabeto-de-letras-diferentes", "fontes-de-letras-estilosas"],
     relatedPosts: ["como-mudar-a-fonte-do-whatsapp", "frases-para-bio-do-instagram"],
   },
 
@@ -1022,7 +1022,7 @@ export const stylePages: StylePage[] = [
   {
     slug: "letras-pequenas",
     navLabel: "Letras pequenas",
-    metaTitle: "Letras Pequenas para Copiar e Colar (ᴠᴇʀsᴀʟᴇᴛᴇ e ˢᵒᵇʳᵉˢᶜʳⁱᵗᵒ)",
+    metaTitle: "Letras Pequenas para Copiar e Colar: ᴠᴇʀsᴀʟᴇᴛᴇ e Mais",
     absoluteTitle: true,
     metaDescription:
       "Gere letras pequenas para copiar e colar: versalete (ᴀʙᴄ), sobrescrito (ᵃᵇᶜ), subscrito e números pequenos (²). Para bio, nick e tags de clã. Grátis.",
@@ -1552,7 +1552,8 @@ export const stylePages: StylePage[] = [
   {
     slug: "simbolos",
     navLabel: "Símbolos para copiar",
-    metaTitle: "Símbolos para Copiar e Colar: ★ ♡ ꧁꧂ 亗 e mais",
+    metaTitle: "Símbolos para Copiar e Colar: ★ ♡ ꧁꧂ 亗 e Muito Mais",
+    absoluteTitle: true,
     metaDescription:
       "Mais de 260 símbolos para copiar e colar: estrelas, corações, ꧁꧂, 亗, flechas, números, kaomoji e aesthetic. Para nick, bio e mensagens.",
     h1: "Símbolos para copiar e colar",

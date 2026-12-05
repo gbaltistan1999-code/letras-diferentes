@@ -253,7 +253,8 @@ export default function TikTokLettersPage() {
             })}
           </ul>
           <p className="mt-4 text-sm text-ink-soft">
-            Veja mais de 60 estilos no <Link href="/" className={link}>gerador de letras diferentes</Link>.
+            Veja mais de 60 estilos no <Link href="/" className={link}>gerador de letras diferentes</Link> ou navegue por{" "}
+            <Link href="/estilos-de-letras" className={link}>todos os estilos de letras</Link>.
           </p>
         </section>
 

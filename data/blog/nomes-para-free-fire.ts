@@ -8,6 +8,7 @@ export const nomesParaFreeFire: BlogPost = {
   slug: "nomes-para-free-fire",
   topics: ["jogos", "nomes"],
   title: "Nomes para Free Fire: 40 ideias de nick com letras diferentes",
+  metaTitle: "Nomes para Free Fire: 40 Nicks com Letras Diferentes",
   description:
     "40 ideias de nomes para Free Fire prontas para copiar: nicks com letras diferentes e símbolos, femininos, masculinos, curtos e engraçados.",
   datePublished: "2026-11-15",

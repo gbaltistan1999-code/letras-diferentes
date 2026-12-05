@@ -129,7 +129,7 @@ Para trocar resumos, combinar trabalhos e sobreviver às provas:
 
 ## Nomes para grupo com letras diferentes
 
-Quer que o grupo se destaque na lista de conversas? Use letras estilosas e símbolos. Toque em "Copiar" e cole no nome do grupo:
+Quer que o grupo se destaque na lista de conversas? Use [letras estilosas](/fontes-de-letras-estilosas) e símbolos. Toque em "Copiar" e cole no nome do grupo:
 
 + ✧ 𝓕𝓪𝓶í𝓵𝓲𝓪 ✧
 + 『𝕬𝖒𝖎𝖌𝖔𝖘』

@@ -211,7 +211,8 @@ export default function NickGeneratorPage() {
           <p className="mt-4 text-sm text-ink-soft">
             Quer ver todos os mais de 60 estilos de uma vez? Use o{" "}
             <Link href="/" className="text-accent underline underline-offset-2">gerador de letras diferentes</Link> ou o{" "}
-            <Link href="/nome-personalizado" className="text-accent underline underline-offset-2">gerador de nome personalizado</Link>.
+            <Link href="/nome-personalizado" className="text-accent underline underline-offset-2">gerador de nome personalizado</Link>. A lista de{" "}
+            <Link href="/estilos-de-letras" className="text-accent underline underline-offset-2">estilos de letras</Link> mostra cada um com exemplo.
           </p>
         </section>
 

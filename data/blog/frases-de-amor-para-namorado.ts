@@ -163,7 +163,7 @@ Para o status do WhatsApp, o Story do Instagram ou aquela mensagem especial, o "
 
 ${amorStyled.map((s) => `+ ${s}`).join("\n")}
 
-Quer escrever o nome dele assim? Digite no [gerador de letras diferentes](/) e escolha o estilo. A [letra cursiva](/letras-cursivas) e as [letras bonitas](/letras-bonitas) são as mais românticas. Para um nome com corações em volta, use o [nome personalizado](/nome-personalizado).
+Quer escrever o nome dele assim? Digite no [gerador de letras diferentes](/) e escolha o estilo. A [letra cursiva](/letras-cursivas) e as [letras bonitas](/letras-bonitas) são as mais românticas. Para um nome com corações em volta, use o [nome personalizado](/nome-personalizado). E se for eternizar o nome dele na pele, veja as [letras para tatuagem](/letras-para-tatuagem).
 
 ## Símbolos de amor para copiar
 

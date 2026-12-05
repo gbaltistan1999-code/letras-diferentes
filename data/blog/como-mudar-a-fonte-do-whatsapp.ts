@@ -43,6 +43,8 @@ Exemplos:
 - _Saudades_ vira ${t("italico-sem-serifa", "Saudades")}
 - ~Hoje não~ vira ${t("riscado", "Hoje não")}
 
+O riscado nativo só aparece dentro do WhatsApp. Para usar texto riscado no nome, na bio do Instagram ou no TikTok, copie das [letras riscadas](/letras-riscadas).
+
 > **Dica:** você pode combinar estilos. Por exemplo, *_texto_* fica em negrito e itálico ao mesmo tempo.
 
 ## Outros formatos do WhatsApp: listas, citação e código
@@ -83,7 +85,7 @@ Veja alguns exemplos:
 - **Cursiva:** ${t("cursiva-negrito", "Bom dia")}
 - **Negrito:** ${t("negrito-sem-serifa", "Bom dia")}
 - **Gótica:** ${t("gotica-negrito", "Bom dia")}
-- **Versalete:** ${t("versalete", "Bom dia")}
+- **Versalete ([letras pequenas](/letras-pequenas)):** ${t("versalete", "Bom dia")}
 - **Bolhas:** ${t("bolhas", "Bom dia")}
 - **Aesthetic:** ${t("largura-total", "Bom dia")}
 

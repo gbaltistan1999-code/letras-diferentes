@@ -51,6 +51,8 @@ Em geral, os estilos que usam os alfabetos mais antigos e difundidos do Unicode,
 + ${t("versalete", "Versalete")}
 + ${t("italico", "Itálico")}
 
+Quer ver esses estilos letra por letra, de A a Z? Veja o [alfabeto de letras diferentes](/alfabeto-de-letras-diferentes).
+
 Já símbolos raros, letras em quadrados pretos (que alguns apps mostram como emoji) e o texto Zalgo têm mais chance de falhar ou de serem cortados.
 
 ## Como resolver

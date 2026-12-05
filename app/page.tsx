@@ -387,6 +387,9 @@ export default function HomePage() {
 
         <section aria-labelledby="estilos" className="mt-14">
           <H2 id="estilos">Estilos e guias por tema</H2>
+          <p className="mt-2 text-ink-soft">
+            Prefere ver tudo em uma página só? Veja a lista de <Link href="/estilos-de-letras" className="text-accent underline underline-offset-2">todos os estilos de letras</Link>, com um exemplo de cada.
+          </p>
           {hubGroups.map((g) => (
             <LinkGrid
               key={g.id}

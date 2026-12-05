@@ -11,7 +11,7 @@ import { buildMetadata, webApplicationSchema } from "@/lib/seo";
 import type { FaqItem } from "@/types";
 
 const path = `/${femNickPage.slug}`;
-const title = "Nomes para Free Fire Feminino: +100 Nicks Bonitos para Copiar";
+const title = "Nomes para Free Fire Feminino: +100 Nicks Bonitos";
 const description =
   "Nomes para Free Fire feminino para copiar e colar: nicks fofos, com símbolos, aesthetic, curtos e poderosos. Escolha o seu e brilhe no jogo!";
 

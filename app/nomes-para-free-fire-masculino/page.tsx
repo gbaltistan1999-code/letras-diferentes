@@ -11,7 +11,7 @@ import { buildMetadata, webApplicationSchema } from "@/lib/seo";
 import type { FaqItem } from "@/types";
 
 const path = `/${mascNickPage.slug}`;
-const title = "Nomes para Free Fire Masculino: +100 Nicks Brabos para Copiar";
+const title = "Nomes para Free Fire Masculino: +100 Nicks Brabos";
 const description =
   "Nomes para Free Fire masculino para copiar e colar: nicks brabos, com símbolos, dark, curtos, em inglês e para clã. Escolha o seu e domine a partida!";
 

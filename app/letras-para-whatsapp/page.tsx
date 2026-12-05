@@ -230,7 +230,7 @@ export default function WhatsAppLettersPage() {
           <H2 id="estilos">Letras diferentes para WhatsApp</H2>
           <p className="mt-3 text-ink-soft">
             Estes são alguns dos estilos do conversor. Os que aparecem bem em quase todos os celulares são o negrito, o
-            itálico e as letras pequenas.
+            itálico e as <Link href="/letras-pequenas" className={link}>letras pequenas</Link>.
           </p>
           <ul className="mt-5 grid gap-2.5">
             {styleRows.map((r) => {
@@ -252,7 +252,8 @@ export default function WhatsAppLettersPage() {
           <p className="mt-4 text-sm text-ink-soft">
             Quer mais de 60 estilos? Veja o <Link href="/" className={link}>gerador de letras diferentes</Link>, as{" "}
             <Link href="/letras-cursivas" className={link}>letras cursivas</Link> e as{" "}
-            <Link href="/letras-goticas" className={link}>letras góticas</Link>.
+            <Link href="/letras-goticas" className={link}>letras góticas</Link>. Para corrigir uma palavra de brincadeira, use as{" "}
+            <Link href="/letras-riscadas" className={link}>letras riscadas</Link>.
           </p>
         </section>
 

@@ -66,7 +66,7 @@ Ou seja: as ideias abaixo são para o campo **Nome**. O @ continua simples, como
 
 ## Nomes aesthetic
 
-O estilo aesthetic usa letras pequenas, espaçadas ou de largura total, com pouco enfeite. Combina com perfis de fotos, arte e lifestyle.
+O estilo aesthetic usa [letras pequenas](/letras-pequenas), espaçadas ou de largura total, com pouco enfeite. Combina com perfis de fotos, arte e lifestyle.
 
 + ${t("espacado-aesthetic", "luna")}
 + ${t("versalete", "céu de maio")}
