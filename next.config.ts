@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
     return [
       // Was briefly a blog post; now a tool page with the generator.
       { source: "/blog/nome-personalizado", destination: "/nome-personalizado", permanent: true },
+      { source: "/blog/frases-de-aniversario", destination: "/frases-de-aniversario", permanent: true },
     ];
   },
 };

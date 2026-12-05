@@ -188,8 +188,8 @@ export const stylePages: StylePage[] = [
           "Para documentos de texto, como Word ou Google Docs, é melhor usar uma fonte cursiva de verdade no próprio editor. Os caracteres deste gerador são símbolos e podem atrapalhar a busca, a correção ortográfica e a leitura por leitores de tela.",
       },
     ],
-    related: ["nome-personalizado", "letras-bonitas", "letras-em-negrito", "alfabeto-de-letras-diferentes", "letras-para-instagram", "letras-goticas", "letras-para-tatuagem"],
-    relatedPosts: ["frases-de-aniversario", "frases-para-bio-do-instagram"],
+    related: ["nome-personalizado", "letras-bonitas", "letras-em-negrito", "alfabeto-de-letras-diferentes", "letras-para-instagram", "letras-goticas", "letras-para-tatuagem", "frases-de-aniversario"],
+    relatedPosts: ["frases-de-amor-para-namorado", "frases-para-bio-do-instagram"],
   },
 
   /* ------------------------------------------------------------------ */
@@ -367,8 +367,8 @@ export const stylePages: StylePage[] = [
           "Sim. Depois de colar, apague os símbolos que não quiser. Ou volte à página inicial e escolha um estilo sem enfeites, como a cursiva ou o negrito.",
       },
     ],
-    related: ["nome-personalizado", "simbolos", "letras-cursivas", "letras-para-instagram", "letras-para-whatsapp", "fontes-de-letras-estilosas", "letras-em-negrito", "frases-de-bom-dia"],
-    relatedPosts: ["frases-de-amor-para-namorado", "frases-de-aniversario", "frases-de-natal-e-ano-novo"],
+    related: ["nome-personalizado", "simbolos", "letras-cursivas", "letras-para-instagram", "letras-para-whatsapp", "fontes-de-letras-estilosas", "letras-em-negrito", "frases-de-bom-dia", "frases-de-aniversario"],
+    relatedPosts: ["frases-de-amor-para-namorado", "frases-de-natal-e-ano-novo"],
   },
 
   /* ------------------------------------------------------------------ */
@@ -1749,6 +1749,12 @@ export const bomDiaPage: NavPage = {
   description: "100 frases e mensagens de bom dia para copiar, com o nome da pessoa e letras diferentes: família, amor, Deus e mais.",
 };
 
+export const aniversarioPage: NavPage = {
+  slug: "frases-de-aniversario",
+  navLabel: "Frases de aniversário",
+  description: "100 frases de aniversário para copiar, com o nome do aniversariante e letras diferentes: amiga, mãe, amor, 15 anos e mais.",
+};
+
 export const alphabetPage: NavPage = {
   slug: "alfabeto-de-letras-diferentes",
   navLabel: "Alfabeto de letras diferentes",
@@ -1766,7 +1772,7 @@ export const navPages: NavPage[] = (() => {
   pages.splice(afterInstagram, 0, whatsappPage, tiktokPage);
   const afterFreeFire = pages.findIndex((p) => p.slug === "letras-para-free-fire") + 1;
   pages.splice(afterFreeFire, 0, nickPage, femNickPage, mascNickPage, discordPage, invisiblePage);
-  pages.push(bomDiaPage);
+  pages.push(bomDiaPage, aniversarioPage);
   return pages;
 })();
 

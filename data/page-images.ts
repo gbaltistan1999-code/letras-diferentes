@@ -10,6 +10,7 @@ import { parseMarkdown } from "@/lib/markdown";
  */
 const staticPageImages: Record<string, string[]> = {
   "/": ["/images/letras-diferentes-estilos.webp", "/images/onde-usar-letras-diferentes.webp"],
+  "/frases-de-aniversario": ["/images/frases-de-aniversario-whatsapp.webp"],
   "/frases-de-bom-dia": ["/images/frases-de-bom-dia-whatsapp.webp"],
   "/gerador-de-nick": ["/images/como-criar-nick.webp"],
   "/letras-para-tiktok": ["/images/letras-para-tiktok.webp", "/images/como-usar-letras-tiktok.webp"],

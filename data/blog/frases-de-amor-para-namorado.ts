@@ -125,7 +125,7 @@ Para mais mensagens de manhã, com o nome dele no estilo que você quiser, use a
 + Que a gente continue escolhendo um ao outro todos os dias.
 + Feliz aniversário de namoro para o meu amor, meu parceiro e meu melhor amigo.
 
-Vai mandar parabéns no aniversário dele? Veja as [frases de aniversário para namorado](/blog/frases-de-aniversario).
+Vai mandar parabéns no aniversário dele? Veja as [frases de aniversário para namorado](/frases-de-aniversario#namorado).
 
 ## Frases engraçadas de amor para namorado
 

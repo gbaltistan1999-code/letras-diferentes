@@ -34,3 +34,19 @@ describe("phrases", () => {
     expect(styleGreeting("Sem saudação.", "negrito", G)).toBe("Sem saudação.");
   });
 });
+
+describe("phrases with several greetings", () => {
+  const B = ["Feliz aniversário", "Parabéns", "Feliz 15 anos"] as const;
+
+  it("puts the name after any bare greeting", () => {
+    expect(personalize("Feliz aniversário! Muita paz.", "ana", B)).toBe("Feliz aniversário, Ana! Muita paz.");
+    expect(personalize("Parabéns! Muita saúde.", "Ana", B)).toBe("Parabéns, Ana! Muita saúde.");
+    expect(personalize("Feliz 15 anos! O mundo é seu.", "Bia", B)).toBe("Feliz 15 anos, Bia! O mundo é seu.");
+    expect(personalize("Mais um ano, mais um motivo para comemorar!", "Ana", B)).toBe("Ana, mais um ano, mais um motivo para comemorar!");
+  });
+
+  it("styles the first greeting in the phrase", () => {
+    const styled = getStyle("negrito").transform("Parabéns, Ana", { accents: "plain" });
+    expect(styleGreeting("Parabéns, Ana! Feliz aniversário.", "negrito", B)).toBe(`${styled}! Feliz aniversário.`);
+  });
+});

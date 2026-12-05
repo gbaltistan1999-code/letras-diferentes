@@ -14,7 +14,11 @@ export interface PhraseSection {
   short?: string;
   /** Optional content under the list (e.g. a link to a related page). */
   after?: React.ReactNode;
+  /** Phrases the visitor posts about themselves: the name is not inserted. */
+  noName?: boolean;
 }
+
+const NO_GREETINGS: string[] = [];
 
 const field =
   "block w-full rounded-xl border border-line bg-paper px-4 py-3 text-lg outline-none transition focus:border-accent focus:ring-4 focus:ring-accent-soft";
@@ -30,12 +34,15 @@ const chip = (active: boolean) =>
  */
 export function PhraseBook({
   greeting,
+  alsoGreetings = NO_GREETINGS,
   sections,
   styleIds,
   samplePlaceholder = "Ana",
 }: {
   /** The greeting to personalize and style, e.g. "Bom dia". */
   greeting: string;
+  /** Other greetings that get the name and the style too, e.g. ["Parabéns"]. */
+  alsoGreetings?: string[];
   sections: PhraseSection[];
   /** Letter styles offered ("normal" = no style). */
   styleIds: string[];
@@ -44,14 +51,17 @@ export function PhraseBook({
   const nameId = useId();
   const [name, setName] = useState("");
   const [styleId, setStyleId] = useState("normal");
-  const [randomPick, setRandomPick] = useState<string | null>(null);
+  const [randomPick, setRandomPick] = useState<{ text: string; withName: boolean } | null>(null);
   const deferredName = useDeferredValue(name);
 
+  const greetings = useMemo(() => [greeting, ...alsoGreetings], [greeting, alsoGreetings]);
   const render = useMemo(
-    () => (phrase: string) => styleGreeting(personalize(phrase, deferredName, greeting), styleId, greeting),
-    [deferredName, styleId, greeting],
+    () =>
+      (phrase: string, withName = true) =>
+        styleGreeting(withName ? personalize(phrase, deferredName, greetings) : phrase, styleId, greetings),
+    [deferredName, styleId, greetings],
   );
-  const all = useMemo(() => sections.flatMap((s) => s.phrases), [sections]);
+  const all = useMemo(() => sections.flatMap((s) => s.phrases.map((text) => ({ text, withName: !s.noName }))), [sections]);
 
   function pickRandom() {
     let next = all[Math.floor(Math.random() * all.length)];
@@ -102,9 +112,9 @@ export function PhraseBook({
         {randomPick && (
           <div className="mt-4 flex items-center gap-3 rounded-xl border border-accent bg-accent-soft/40 px-4 py-3" aria-live="polite">
             <p className="min-w-0 flex-1 font-[family-name:var(--font-symbols)] text-lg leading-snug [overflow-wrap:anywhere]">
-              {render(randomPick)}
+              {render(randomPick.text, randomPick.withName)}
             </p>
-            <CopyButton text={render(randomPick)} label="Copiar frase aleatória" />
+            <CopyButton text={render(randomPick.text, randomPick.withName)} label="Copiar frase aleatória" />
           </div>
         )}
         <p className="mt-3 text-xs text-ink-soft">O nome e o estilo mudam todas as frases da página. Nada do que você digita sai do seu navegador.</p>
@@ -130,7 +140,7 @@ export function PhraseBook({
             </h2>
             <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
               {s.phrases.map((p, i) => {
-                const text = render(p);
+                const text = render(p, !s.noName);
                 return (
                   <li key={p} className="flex items-center gap-3 rounded-xl border border-line bg-surface px-4 py-3">
                     <p className="min-w-0 flex-1 font-[family-name:var(--font-symbols)] text-lg leading-snug [overflow-wrap:anywhere]">{text}</p>

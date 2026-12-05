@@ -17,13 +17,12 @@ import { frasesParaBio } from "./frases-para-bio-do-instagram";
 import { quadradinhosUnicode } from "./letras-diferentes-quadradinhos-unicode";
 import { nomesParaFreeFire } from "./nomes-para-free-fire";
 import { nomesParaInstagram } from "./nomes-para-instagram";
-import { frasesDeAniversario } from "./frases-de-aniversario";
 import { nomesParaRoblox } from "./nomes-para-roblox";
 import { legendasParaFotosSozinha } from "./legendas-para-fotos-sozinha";
 import { frasesDeAmorParaNamorado } from "./frases-de-amor-para-namorado";
 
 /** Newest first. */
-export const blogPosts: BlogPost[] = [frasesDeAmorParaNamorado, legendasParaFotosSozinha, nomesParaRoblox, frasesDeAniversario, nomesParaInstagram, frasesDeNatalEAnoNovo, comoMudarAFonteDoWhatsapp, frasesParaStatus, nomesParaGrupoDeWhatsapp, nomesParaFreeFire, frasesParaBio, quadradinhosUnicode].sort((a, b) =>
+export const blogPosts: BlogPost[] = [frasesDeAmorParaNamorado, legendasParaFotosSozinha, nomesParaRoblox, nomesParaInstagram, frasesDeNatalEAnoNovo, comoMudarAFonteDoWhatsapp, frasesParaStatus, nomesParaGrupoDeWhatsapp, nomesParaFreeFire, frasesParaBio, quadradinhosUnicode].sort((a, b) =>
   b.datePublished.localeCompare(a.datePublished),
 );
 

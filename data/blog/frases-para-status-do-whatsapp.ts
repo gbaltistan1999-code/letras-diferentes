@@ -139,7 +139,7 @@ Uma para cada dia, de segunda a domingo. Para mandar logo cedo, veja também as 
 + Sábado é para fazer nada e não sentir culpa.
 + Domingo é dia de família, café e preguiça.
 
-No fim de ano, veja também as [frases de Natal e Ano Novo](/blog/frases-de-natal-e-ano-novo) para o status. E para dar parabéns a alguém, tem mais de 80 [frases de aniversário](/blog/frases-de-aniversario).
+No fim de ano, veja também as [frases de Natal e Ano Novo](/blog/frases-de-natal-e-ano-novo) para o status. E para dar parabéns a alguém, tem 100 [frases de aniversário](/frases-de-aniversario).
 
 ## Frases para status com letras diferentes
 

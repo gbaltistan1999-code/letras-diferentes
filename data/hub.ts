@@ -64,6 +64,9 @@ export const hubGroups: HubGroup[] = [
     id: "frases",
     heading: "Frases prontas para copiar",
     intro: "Mensagens prontas para copiar, com o nome da pessoa e o estilo de letra que você escolher.",
-    items: [{ slug: "frases-de-bom-dia", example: "cursiva-negrito", sample: "Bom dia" }],
+    items: [
+      { slug: "frases-de-bom-dia", example: "cursiva-negrito", sample: "Bom dia" },
+      { slug: "frases-de-aniversario", example: "cursiva-negrito", sample: "Parabéns" },
+    ],
   },
 ];

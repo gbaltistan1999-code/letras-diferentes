@@ -228,7 +228,7 @@ export default function BomDiaPage() {
             { href: "/letras-cursivas", label: "Letras cursivas", description: "O estilo que mais combina com um bom dia." },
             { href: "/simbolos", label: "Símbolos para copiar", description: "☀️ ✨ ♡ e centenas de outros enfeites." },
             { href: "/blog/frases-para-status-do-whatsapp", label: "Frases para status do WhatsApp", description: "70 frases curtas por tema." },
-            { href: "/blog/frases-de-aniversario", label: "Frases de aniversário", description: "Mais de 80 mensagens de parabéns." },
+            { href: "/frases-de-aniversario", label: "Frases de aniversário", description: "100 mensagens com o nome do aniversariante." },
             { href: "/blog/nomes-para-grupo-de-whatsapp", label: "Nomes para grupo de WhatsApp", description: "+80 ideias para o grupo da família." },
           ]}
         />
