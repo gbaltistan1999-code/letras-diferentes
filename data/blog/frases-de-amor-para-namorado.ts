@@ -179,6 +179,8 @@ Quer mais? Veja todos os [símbolos para copiar](/simbolos).
 
 ## Como mandar sua mensagem de amor
 
+![Mão segurando um celular com a mensagem Te amo, amor em letra cursiva e um coração vermelho em uma conversa do WhatsApp, ao lado de rosas vermelhas e cor-de-rosa, corações e pétalas](/blog/frases-de-amor-para-namorado-whatsapp.webp "Um te amo em letra cursiva deixa a mensagem mais romântica.")
+
 1. Escolha a frase e toque em **Copiar**.
 2. **No WhatsApp:** cole na conversa com ele, ou crie um status de texto na aba **Atualizações** para todo mundo ver.
 3. **No Instagram:** cole na legenda de uma foto de vocês ou no texto de um Story e marque o @ dele.
