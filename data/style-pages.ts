@@ -368,7 +368,7 @@ export const stylePages: StylePage[] = [
       },
     ],
     related: ["nome-personalizado", "simbolos", "letras-cursivas", "letras-para-instagram", "letras-para-whatsapp", "fontes-de-letras-estilosas", "letras-em-negrito", "frases-de-bom-dia"],
-    relatedPosts: ["frases-de-aniversario", "frases-de-natal-e-ano-novo"],
+    relatedPosts: ["frases-de-amor-para-namorado", "frases-de-aniversario", "frases-de-natal-e-ano-novo"],
   },
 
   /* ------------------------------------------------------------------ */

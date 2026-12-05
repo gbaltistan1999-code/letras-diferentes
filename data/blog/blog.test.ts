@@ -19,10 +19,13 @@ describe("blog posts", () => {
   });
 
   it("same platform comes before same format", () => {
-    const list = related("nomes-para-instagram");
-    expect(list.slice(0, 3).sort()).toEqual(
-      ["frases-de-aniversario", "frases-para-bio-do-instagram", "legendas-para-fotos-sozinha"].sort(),
-    );
+    // nomes-para-instagram is ["instagram", "nomes"]: posts sharing "instagram"
+    // must all come before posts that only share "nomes".
+    const list = getRelatedPosts(getBlogPost("nomes-para-instagram")!);
+    const instagram = list.map((p) => p.topics.includes("instagram"));
+    expect(instagram.slice(0, 3)).toEqual([true, true, true]);
+    expect(instagram.indexOf(false) === -1 || !instagram.slice(instagram.indexOf(false)).includes(true)).toBe(true);
+    expect(list.map((p) => p.slug)).toContain("frases-para-bio-do-instagram");
     expect(related("nomes-para-free-fire")[0]).toBe("nomes-para-roblox");
   });
 });
