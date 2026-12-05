@@ -10,6 +10,23 @@ import type { ContentSection } from "@/types";
 
 const Text = ({ text }: { text: string }) => <InlineContent content={parseInline(text)} />;
 
+/** A 16:9 content image (1200×675) with an optional caption. */
+export function Figure({ src, alt, caption }: { src: string; alt: string; caption?: string }) {
+  return (
+    <figure className="my-6">
+      <Image
+        src={src}
+        alt={alt}
+        width={1200}
+        height={675}
+        sizes="(min-width: 768px) 720px, 100vw"
+        className="h-auto w-full rounded-2xl border border-line"
+      />
+      {caption && <figcaption className="mt-2 text-center text-sm text-ink-soft">{caption}</figcaption>}
+    </figure>
+  );
+}
+
 /**
  * Renders data-driven content sections. Text supports **bold** and
  * [links](/path); `copy` lines get a "Copiar" button.
@@ -20,21 +37,7 @@ export function Sections({ sections }: { sections: ContentSection[] }) {
       {sections.map((section) => (
         <section key={section.heading}>
           <h2 className="text-ink">{section.heading}</h2>
-          {section.image && (
-            <figure className="my-6">
-              <Image
-                src={section.image.src}
-                alt={section.image.alt}
-                width={1200}
-                height={675}
-                sizes="(min-width: 768px) 720px, 100vw"
-                className="h-auto w-full rounded-2xl border border-line"
-              />
-              {section.image.caption && (
-                <figcaption className="mt-2 text-center text-sm text-ink-soft">{section.image.caption}</figcaption>
-              )}
-            </figure>
-          )}
+          {section.image && <Figure {...section.image} />}
           {section.paragraphs?.map((p) => (
             <p key={p}>
               <Text text={p} />

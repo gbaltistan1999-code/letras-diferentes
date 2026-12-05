@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { AlphabetPicker } from "@/components/AlphabetPicker";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { LinkGrid } from "@/components/ContentBlocks";
+import { Figure, LinkGrid } from "@/components/ContentBlocks";
 import { CopyButton } from "@/components/CopyButton";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -117,6 +117,11 @@ export default function AlphabetPage() {
 
         <section aria-labelledby="como-usar">
           <H2 id="como-usar">Como usar o alfabeto de letras diferentes</H2>
+          <Figure
+            src="/images/alfabeto-de-letras-diferentes.webp"
+            alt="Mão segurando um celular com as letras A, B, C e D em quatro estilos, cursiva, gótica, bolha colorida e contorno, cada letra em um quadradinho, com letras A, B e C em 3D flutuando ao redor"
+            caption="Cada estilo tem o alfabeto completo: toque na letra e copie."
+          />
           <div className="prose-content mt-4">
             <ol>
               <li>Escolha o estilo no quadro do topo da página.</li>

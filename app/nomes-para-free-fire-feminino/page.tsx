@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { LinkGrid } from "@/components/ContentBlocks";
+import { Figure, LinkGrid } from "@/components/ContentBlocks";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { NickCard as Nick } from "@/components/NickCard";
@@ -193,6 +193,11 @@ export default function FemNickPage() {
 
         <section aria-labelledby="como-colocar">
           <H2 id="como-colocar">Como colocar símbolos no nome do Free Fire?</H2>
+          <Figure
+            src="/images/nomes-para-free-fire-feminino.webp"
+            alt="Duas mãos com unhas cor-de-rosa segurando um celular na horizontal com o lobby de um jogo de battle royale, uma personagem de roupa rosa ao lado de um gatinho e o nick Lua em letra cursiva entre corações no topo da tela, com corações de neon ao fundo"
+            caption="Corações nas pontas e letra cursiva deixam o nick feminino fofo e fácil de ler."
+          />
           <div className="prose-content mt-4">
             <ol>
               <li>Copie o nick que você escolheu nesta página.</li>

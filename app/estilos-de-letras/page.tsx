@@ -1,3 +1,4 @@
+import { Figure } from "@/components/ContentBlocks";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -118,6 +119,11 @@ export default function StylesHubPage() {
           <h2 id="como-escolher" className="text-2xl font-semibold tracking-tight">
             Como escolher o estilo de letra
           </h2>
+          <Figure
+            src="/images/estilos-de-letras.webp"
+            alt="Mão segurando um celular com a palavra Estilo escrita em seis estilos de letra, cursiva, gótica, negrito, versalete, bolha e contorno, cada uma com um botão de copiar, cercado de letras A, B, C, D, E e F lilás e cor-de-rosa"
+            caption="A mesma palavra em seis estilos: compare e escolha o que combina com você."
+          />
           <div className="prose-content mt-4">
             <ul>
               <li>

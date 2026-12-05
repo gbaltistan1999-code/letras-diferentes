@@ -1,5 +1,5 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { LinkGrid } from "@/components/ContentBlocks";
+import { Figure, LinkGrid } from "@/components/ContentBlocks";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { TattooGenerator } from "@/components/TattooGenerator";
@@ -114,6 +114,11 @@ export default function TattooPage() {
       <article className="mt-16 space-y-14">
         <section aria-labelledby="como-usar">
           <H2 id="como-usar">Como usar o gerador de letras para tatuagem</H2>
+          <Figure
+            src="/images/letras-para-tatuagem.webp"
+            alt="Mãos de tatuador com luvas pretas segurando um celular com a palavra Liberdade em letra cursiva, ao lado do decalque com a mesma palavra, uma máquina de tatuagem e copinhos de tinta preta"
+            caption="Mostre a letra escolhida no celular para o tatuador montar o decalque."
+          />
           <ol className="mt-5 grid gap-3 sm:grid-cols-3">
             {[
               ["Digite o texto", "Escreva o nome, a data ou a frase da sua tatuagem, ou toque em uma das ideias."],

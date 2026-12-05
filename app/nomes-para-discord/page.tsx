@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { LinkGrid } from "@/components/ContentBlocks";
+import { Figure, LinkGrid } from "@/components/ContentBlocks";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { NickCard } from "@/components/NickCard";
@@ -202,6 +202,11 @@ export default function DiscordPage() {
       <article className="mt-10 space-y-12">
         <section aria-labelledby="onde-funciona">
           <H2 id="onde-funciona">Onde as letras diferentes funcionam no Discord</H2>
+          <Figure
+            src="/images/nomes-para-discord.webp"
+            alt="Mão segurando um celular com a lista de membros de um servidor em modo escuro, com o nome SHADOW em letras pequenas e uma estrela ao lado de um avatar online, em uma mesa gamer com headset e teclado de luz roxa"
+            caption="O nome de exibição aceita letras diferentes e aparece na lista de membros do servidor."
+          />
           <p className="mt-3 text-ink-soft">
             O Discord tem dois nomes: o <strong>nome de usuário</strong> (o @, único e sem enfeites) e o{" "}
             <strong>nome exibido</strong>, que é o que aparece nas conversas. As letras diferentes vão no nome exibido.

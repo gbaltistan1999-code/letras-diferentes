@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { LinkGrid } from "@/components/ContentBlocks";
+import { Figure, LinkGrid } from "@/components/ContentBlocks";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { NickCard as Nick } from "@/components/NickCard";
@@ -201,6 +201,11 @@ export default function MascNickPage() {
 
         <section aria-labelledby="como-colocar">
           <H2 id="como-colocar">Como colocar símbolos no nome do Free Fire?</H2>
+          <Figure
+            src="/images/nomes-para-free-fire-masculino.webp"
+            alt="Duas mãos com luvas segurando um celular na horizontal com o lobby de um jogo de battle royale, um personagem de cabelo branco e roupa preta e vermelha e o nick Brabo em letra gótica entre coroas no topo da tela, com fogo e luzes vermelhas ao fundo"
+            caption="Um nick curto em letra gótica com enfeites nas pontas fica brabo no lobby."
+          />
           <div className="prose-content mt-4">
             <ol>
               <li>Copie o nick que você escolheu nesta página.</li>

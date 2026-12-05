@@ -10,12 +10,18 @@ import { parseMarkdown } from "@/lib/markdown";
  */
 const staticPageImages: Record<string, string[]> = {
   "/": ["/images/letras-diferentes-estilos.webp", "/images/onde-usar-letras-diferentes.webp"],
+  "/alfabeto-de-letras-diferentes": ["/images/alfabeto-de-letras-diferentes.webp"],
+  "/estilos-de-letras": ["/images/estilos-de-letras.webp"],
   "/frases-de-aniversario": ["/images/frases-de-aniversario-whatsapp.webp"],
   "/frases-de-bom-dia": ["/images/frases-de-bom-dia-whatsapp.webp"],
   "/gerador-de-nick": ["/images/como-criar-nick.webp"],
+  "/letras-para-tatuagem": ["/images/letras-para-tatuagem.webp"],
   "/letras-para-tiktok": ["/images/letras-para-tiktok.webp", "/images/como-usar-letras-tiktok.webp"],
   "/letras-para-whatsapp": ["/images/letras-para-whatsapp.webp", "/images/como-usar-letras-whatsapp.webp"],
   "/nome-invisivel": ["/images/nome-invisivel-copiar.webp", "/images/como-colocar-nome-invisivel.webp"],
+  "/nomes-para-discord": ["/images/nomes-para-discord.webp"],
+  "/nomes-para-free-fire-feminino": ["/images/nomes-para-free-fire-feminino.webp"],
+  "/nomes-para-free-fire-masculino": ["/images/nomes-para-free-fire-masculino.webp"],
 };
 
 function blogImages(): Record<string, string[]> {
